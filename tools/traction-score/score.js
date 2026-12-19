@@ -18,7 +18,7 @@ const stages=[
     "research-businesses",
     "Research real businesses",
     "Verify three businesses and record legitimate source URLs.",
-    "/resources/#prompts",
+    "/tools/prospect-intelligence/",
     [
       "No verification",
       "Occasional informal checks",
@@ -32,7 +32,7 @@ const stages=[
     "assemble-pipeline",
     "Assemble your prospect pipeline",
     "Organize three verified records with next actions.",
-    "/resources/downloads/prospect-registry-template.csv",
+    "/tools/prospect-intelligence/",
     [
       "No registry",
       "Scattered notes",

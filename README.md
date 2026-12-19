@@ -96,3 +96,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 ## TRACTION Activity Planner
 
 [Activity Planner](https://traction-calculator.vercel.app/tools/activity-planner/) turns conversation goals into realistic weekly workloads. See [methodology](docs/activity-planner.md).
+
+## TRACTION Prospect Intelligence Assistant
+
+[Prospect Intelligence Assistant](https://traction-calculator.vercel.app/tools/prospect-intelligence/) formats research prompts and reviewable prospect records locally. See [methodology](docs/prospect-intelligence.md).

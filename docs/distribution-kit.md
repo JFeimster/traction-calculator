@@ -72,3 +72,7 @@ Stop prospecting everywhere. Define a focused market and research plan: https://
 ## Activity Planner (draft promotion)
 
 Turn your goals into daily work. Plan capacity before scaling: https://traction-calculator.vercel.app/tools/activity-planner/
+
+## Prospect Intelligence Assistant (draft promotion)
+
+Research first. Reach out second. Prepare source-backed research briefs: https://traction-calculator.vercel.app/tools/prospect-intelligence/

@@ -108,10 +108,12 @@
       "name": "Prospect Intelligence Assistant",
       "purpose": "Prepare source-based research briefs",
       "priority": "priority",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/prospect-intelligence/",
+      "source": "tools/prospect-intelligence/index.html",
+      "dataBoundary": "browser_memory_only",
+      "verification": "source_present_runtime_checks_outstanding"
     },
     {
       "id": "outreach-studio",
