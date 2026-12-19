@@ -1,0 +1,102 @@
+[
+  {
+    "filename": "01-fab-traction-ai-prospecting-in-action-cover.png",
+    "alt": "Contractor service truck outside a building supply store, with a smartphone showing conceptual AI prospect insights.",
+    "caption": "From truck photos to funding applications: turning everyday business encounters into potential funding opportunities.",
+    "placement": "Page cover or opening image",
+    "original_dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "508410b815d6ca44ea7175f457df45ce3f12fc93f78a57a1ccc6b61227cc0aa9",
+    "original": "artwork/originals/01-fab-traction-ai-prospecting-in-action-cover.png",
+    "web": "artwork/web/01-fab-traction-ai-prospecting-in-action-cover.webp",
+    "social": "artwork/social/01-fab-traction-ai-prospecting-in-action-cover.jpg",
+    "social_dimensions": [
+      1600,
+      900
+    ],
+    "original_bytes": 3355225,
+    "web_bytes": 252108
+  },
+  {
+    "filename": "02-fab-traction-framework-infographic.png",
+    "alt": "Eight-step TRACTION framework: target, research, assemble, craft, take the conversation offline, implement follow-up, observe and normalize.",
+    "caption": "The TRACTION framework: an eight-step system for AI-assisted prospecting.",
+    "placement": "The TRACTION framework",
+    "original_dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "855bebab60ba1765c29ee79d5afa5d01d832089a033aa894f9fd54f8d716284e",
+    "original": "artwork/originals/02-fab-traction-framework-infographic.png",
+    "web": "artwork/web/02-fab-traction-framework-infographic.webp",
+    "social": "artwork/social/02-fab-traction-framework-infographic.jpg",
+    "social_dimensions": [
+      1600,
+      900
+    ],
+    "original_bytes": 3187296,
+    "web_bytes": 238202
+  },
+  {
+    "filename": "03-fab-traction-ai-prospecting-workflow.png",
+    "alt": "Nine-stage workflow from spotting an opportunity through research, outreach review, follow-up, conversation and application routing.",
+    "caption": "From field observation to funding opportunity: AI efficiency with human judgment.",
+    "placement": "What does this look like in practice?",
+    "original_dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "a5de41426961764936e118d66cf35d6f0307772292c002743bf7a1538873c345",
+    "original": "artwork/originals/03-fab-traction-ai-prospecting-workflow.png",
+    "web": "artwork/web/03-fab-traction-ai-prospecting-workflow.webp",
+    "social": "artwork/social/03-fab-traction-ai-prospecting-workflow.jpg",
+    "social_dimensions": [
+      1600,
+      900
+    ],
+    "original_bytes": 3215548,
+    "web_bytes": 232208
+  },
+  {
+    "filename": "04-fab-traction-7-day-prospecting-challenge.png",
+    "alt": "Seven-day checklist: choose a market, identify ten businesses, research, draft outreach, conduct compliant outreach, follow up and evaluate.",
+    "caption": "One workflow. Seven days. Real traction.",
+    "placement": "Your seven-day prospecting challenge",
+    "original_dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "66c7d5ecd6512d22fb482746f5a5d84413c69ffb1475292e705924c21c9110e7",
+    "original": "artwork/originals/04-fab-traction-7-day-prospecting-challenge.png",
+    "web": "artwork/web/04-fab-traction-7-day-prospecting-challenge.webp",
+    "social": "artwork/social/04-fab-traction-7-day-prospecting-challenge.jpg",
+    "social_dimensions": [
+      1080,
+      1350
+    ],
+    "original_bytes": 3432785,
+    "web_bytes": 253086
+  },
+  {
+    "filename": "05-fab-traction-automate-the-workload-linkedin.png",
+    "alt": "Contractor truck and smartphone beneath the headline Automate the workload. Not the relationship.",
+    "caption": "Automate the workload. Not the relationship.",
+    "placement": "Promotional materials",
+    "original_dimensions": [
+      1122,
+      1402
+    ],
+    "sha256": "94aff35e3897da694311903f72e7fa80c6ccf67d97987510f3853177584748e1",
+    "original": "artwork/originals/05-fab-traction-automate-the-workload-linkedin.png",
+    "web": "artwork/web/05-fab-traction-automate-the-workload-linkedin.webp",
+    "social": "artwork/social/05-fab-traction-automate-the-workload-linkedin.jpg",
+    "social_dimensions": [
+      1080,
+      1350
+    ],
+    "original_bytes": 3203028,
+    "web_bytes": 217040
+  }
+]
