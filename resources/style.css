@@ -86,3 +86,26 @@ section{padding:20px 0}
 @media(max-width:700px){.feature-split{grid-template-columns:1fr;gap:16px}.feature-split .edition-art{max-width:320px}}
 @media(max-width:520px){.framework-grid,.prompt-grid{grid-template-columns:1fr}.stage-card{min-height:0}.prompt-card summary,.prompt-card .prompt-body{grid-column:1;grid-row:auto}.prompt-card summary{min-height:96px}}
 @media(prefers-reduced-motion:reduce){.stage-card,.prompt-card summary{transition:none}.stage-card:hover{transform:none}}
+
+/* Phase 01.3 — refined prompt cards and conversion panels */
+.prompt-card summary{min-height:170px;justify-content:flex-start;gap:9px;padding:16px 18px}
+.prompt-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.prompt-icon{width:22px;height:22px;color:var(--accent);flex:none}
+.prompt-title{font-size:16px;line-height:1.35}
+.prompt-description{font-size:14px;line-height:1.45;color:var(--muted);font-weight:400}
+.prompt-open{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:4px}
+.prompt-open::after,.prompt-card[open] .prompt-open::after{content:none}
+.prompt-chevron{width:16px;height:16px;transition:transform .18s}
+.prompt-card[open] .prompt-chevron{transform:rotate(180deg)}
+#challenge .feature-split>.edition-art,.editorial-split>.edition-art{background:var(--panel);border:1px solid var(--line);padding:12px;border-radius:12px;max-width:400px}
+.challenge-join{display:block;margin-top:12px;padding:12px 16px;border-radius:6px;background:var(--accent);color:var(--bg);text-align:center;text-decoration:none;font-weight:700}
+.editorial-section .editorial-split{padding:20px;background:linear-gradient(145deg,#272c29,var(--bg));border:1px solid var(--line);border-radius:14px;gap:32px}
+.editorial-copy h2{margin:6px 0 10px;line-height:1.15}
+.editorial-copy .eyebrow{margin:0}
+.editorial-copy .editorial-actions{display:grid;grid-template-columns:1fr;gap:10px}
+.editorial-actions a{justify-content:center;text-align:center;width:100%}
+.editorial-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:13px}
+.editorial-attribution{border-top:1px solid var(--line);margin-top:20px;padding-top:8px;font-size:13px;color:var(--muted)}
+.editorial-attribution p{margin:8px 0}
+@media(max-width:700px){.editorial-section .editorial-split{padding:14px;gap:20px}}
+@media(prefers-reduced-motion:reduce){.prompt-chevron{transition:none}}

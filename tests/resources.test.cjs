@@ -28,7 +28,9 @@ test('resource hub preserves controls, routes and all public downloads', () => {
   }
   for (const link of links) assert.ok(binary(link.slice(1)).length, link);
   for (const id of ['framework','workflow','prompts','challenge','downloads']) assert.ok(h.includes('id="' + id + '"'));
-  assert.ok(h.includes('id="shareHub"'));
+  assert.ok(!h.includes('id="shareHub"'));
+  assert.ok(h.includes('class="challenge-join"'));
+  assert.equal((h.match(/class="prompt-icon"/g) || []).length, 6);
   assert.ok(read('index.html').includes('href="/resources/"'));
   assert.ok(read('sitemap.xml').includes('https://traction-calculator.vercel.app/resources/'));
   assert.ok(h.includes('href="#challenge"'));
