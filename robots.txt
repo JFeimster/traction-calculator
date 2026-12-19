@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /tests/
 Disallow: /AGENTS.md
+Sitemap: https://traction-calculator.vercel.app/sitemap.xml

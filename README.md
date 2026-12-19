@@ -24,6 +24,7 @@ Rates are percentages, not probabilities estimated by TRACTION. Fractional deals
 - favicon.svg — original TRACTION mark
 - assets/social-preview.svg and social-preview.png — matching 1200 × 630 artwork
 - robots.txt — crawl guidance
+- sitemap.xml — canonical production URL
 - vercel.json — static security response headers
 - tests/calculator.test.cjs — built-in Node test runner, no dependencies
 - AGENTS.md — scoped maintenance guidance
@@ -31,8 +32,19 @@ Rates are percentages, not probabilities estimated by TRACTION. Fractional deals
 ## Test
 Run `node --test tests/calculator.test.cjs` using Node 18+. Check keyboard navigation, invalid values, reset, copy fallback, print and narrow layouts in a browser.
 
-## Deployment (not yet connected)
-Import this existing repository in Vercel, choose the Other framework preset, leave install/build commands empty and use the repository root as the static site. Confirm the assigned production hostname before adding canonical, og:url, absolute og:image, twitter:image and sitemap.xml. Switch twitter:card to summary_large_image once its image URL is present. Preserve the two existing CTAs; do not add tracking or collect campaign inputs by default.
+## Production
+[Open the live TRACTION Calculator](https://traction-calculator.vercel.app/)
+
+Hosted on the existing Vercel project linked to this repository's main branch. No dependencies, environment variables, install or build commands are required. Canonical URL, absolute Open Graph and social image metadata, and sitemap are configured for the production hostname. If that hostname changes, update index.html, robots.txt, sitemap.xml and this README together.
+
+### Embed
+Use a normal link by default. For a trusted website, an iframe can use the production URL with width 100%, an accessible title, and a height appropriate to its container (allow scrolling). For example:
+
+```html
+<iframe src="https://traction-calculator.vercel.app/" title="TRACTION AI Prospecting Economics Calculator" width="100%" height="1000" style="border:0" loading="lazy"></iframe>
+```
+
+Narrow containers may need more height. No automatic parent-frame resizing is included. Use a regular link if embedding is restricted by the host platform. Preserve existing CTAs and local-only calculation behavior.
 
 ## Resources
 [The Funding Agency Blueprint](https://www.linkedin.com/newsletters/the-funding-agency-blueprint-7327196925177327617/) · [Become a Business Funding Broker](https://tally.so/r/mOe658)

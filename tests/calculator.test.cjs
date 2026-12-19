@@ -40,3 +40,11 @@ test('interface controls, labels, validation and metadata',()=>{
   assert.ok(html.includes('https://tally.so/r/mOe658'));
   assert.ok(html.includes('7327196925177327617'));
 });
+
+test('production URL, social metadata, sitemap and metric labels',()=>{
+  const root='https://traction-calculator.vercel.app/';
+  for(const part of ['rel="canonical" href="'+root+'"','property="og:url" content="'+root+'"','property="og:image" content="'+root+'assets/social-preview.png"','name="twitter:image" content="'+root+'assets/social-preview.png"','name="twitter:card" content="summary_large_image"'])assert.ok(html.includes(part));
+  for(const id of ['gross','net','hours','costPerDeal','breakEven'])assert.ok(html.includes('id="'+id+'" aria-labelledby="'+id+'Label"'));
+  assert.ok(fs.readFileSync(path.join(__dirname,'../sitemap.xml'),'utf8').includes('<loc>'+root+'</loc>'));
+  assert.ok(fs.readFileSync(path.join(__dirname,'../robots.txt'),'utf8').includes('Sitemap: '+root+'sitemap.xml'));
+});
