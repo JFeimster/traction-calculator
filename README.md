@@ -92,3 +92,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 ## TRACTION Territory Planner
 
 [Territory Planner](https://traction-calculator.vercel.app/tools/territory-planner/) produces a focused market brief and controlled research batches using the original research prompt. See [methodology](docs/territory-planner.md).
+
+## TRACTION Activity Planner
+
+[Activity Planner](https://traction-calculator.vercel.app/tools/activity-planner/) turns conversation goals into realistic weekly workloads. See [methodology](docs/activity-planner.md).

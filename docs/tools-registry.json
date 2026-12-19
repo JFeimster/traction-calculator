@@ -96,10 +96,12 @@
       "name": "Activity Planner",
       "purpose": "Model daily and weekly activity targets",
       "priority": "priority",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/activity-planner/",
+      "source": "tools/activity-planner/index.html",
+      "dataBoundary": "browser_memory_only",
+      "verification": "source_present_runtime_checks_outstanding"
     },
     {
       "id": "prospect-intelligence",

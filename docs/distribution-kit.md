@@ -68,3 +68,7 @@ Eight stages. One score. One practical place to start. Free, ungated, unvalidate
 ## Territory Planner (draft promotion)
 
 Stop prospecting everywhere. Define a focused market and research plan: https://traction-calculator.vercel.app/tools/territory-planner/
+
+## Activity Planner (draft promotion)
+
+Turn your goals into daily work. Plan capacity before scaling: https://traction-calculator.vercel.app/tools/activity-planner/

@@ -1,0 +1,3 @@
+# TRACTION Activity Planner
+
+Browser-only workload model. Required prospects = ceil(goal / decimal rate); zero goal yields zero, positive goal at zero rate is infeasible. Capacity = floor((hours − reserved hours) × 60 / preparation minutes). Allocate integers evenly with remainders on earlier days. Capacity-limited schedule = min(required, capacity); infeasible rate produces no scheduled target. User assumptions are not forecasts. Reserve time for actual relationships, follow-up and review. Use original prompts 5 and 6 in the canonical prompt pack and the existing weekly scorecard. No new data collection or external submissions.

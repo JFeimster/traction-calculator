@@ -73,8 +73,8 @@ const stages=[
   [
     "implement-followup",
     "Implement disciplined follow-up",
-    "Review next actions, preferences and suppression.",
-    "/resources/#prompts",
+    "Review next actions, preferences and suppression; reserve time for relationship work.",
+    "/tools/activity-planner/",
     [
       "No follow-up controls",
       "Ad hoc reminders",
