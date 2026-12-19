@@ -276,6 +276,31 @@
         "traction-calculator"
       ],
       "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "partner-activation-kit",
+      "name": "TRACTION Partner Activation Kit",
+      "status": "implemented",
+      "kind": "resource",
+      "path": "/resources/partners/",
+      "source": "resources/partners/index.html",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "partner-kit-download",
+      "name": "Partner Activation Kit Download",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/partners/partner-activation-kit.md",
+      "source": "resources/partners/partner-activation-kit.md"
+    },
+    {
+      "id": "partner-editorial-calendar",
+      "name": "30-Day Editorial Calendar",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/partners/editorial-calendar.csv",
+      "source": "resources/partners/editorial-calendar.csv"
     }
   ]
 }

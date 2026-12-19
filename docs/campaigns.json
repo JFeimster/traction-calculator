@@ -82,6 +82,64 @@
           "url": "https://traction-calculator.vercel.app/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=traction-calculator"
         }
       ]
+    },
+    {
+      "campaign": "traction_partner_activation",
+      "measurement": "not_instrumented",
+      "links": [
+        {
+          "label": "Partner kit",
+          "url": "https://traction-calculator.vercel.app/resources/partners/?utm_source=partner&utm_medium=referral&utm_campaign=traction_partner_activation&utm_content=kit"
+        },
+        {
+          "label": "Newsletter",
+          "url": "https://traction-calculator.vercel.app/tools/?utm_source=linkedin&utm_medium=newsletter&utm_campaign=traction_partner_activation&utm_content=launch"
+        },
+        {
+          "label": "Social",
+          "url": "https://traction-calculator.vercel.app/tools/?utm_source=linkedin&utm_medium=social&utm_campaign=traction_partner_activation&utm_content=launch"
+        },
+        {
+          "label": "Partner email",
+          "url": "https://traction-calculator.vercel.app/resources/?utm_source=partner&utm_medium=email&utm_campaign=traction_partner_activation&utm_content=invitation"
+        },
+        {
+          "label": "Field Challenge",
+          "url": "https://traction-calculator.vercel.app/resources/?utm_source=partner&utm_medium=referral&utm_campaign=traction_partner_activation&utm_content=challenge#challenge"
+        },
+        {
+          "label": "Power Hour resources",
+          "url": "https://traction-calculator.vercel.app/resources/?utm_source=partner&utm_medium=referral&utm_campaign=traction_partner_activation&utm_content=power_hour#power-hour"
+        },
+        {
+          "label": "Academy resources",
+          "url": "https://traction-calculator.vercel.app/resources/academy/?utm_source=partner&utm_medium=referral&utm_campaign=traction_partner_activation&utm_content=academy"
+        },
+        {
+          "label": "AI Agents & Automation Lab",
+          "url": "https://traction-calculator.vercel.app/tools/prospect-intelligence/?utm_source=wix_groups&utm_medium=community&utm_campaign=traction_partner_activation&utm_content=ai_agents_lab"
+        },
+        {
+          "label": "Moonshine Partner Tools Lab",
+          "url": "https://traction-calculator.vercel.app/tools/?utm_source=wix_groups&utm_medium=community&utm_campaign=traction_partner_activation&utm_content=partner_tools_lab"
+        },
+        {
+          "label": "Affiliate Loan Broker Accelerator",
+          "url": "https://traction-calculator.vercel.app/resources/?utm_source=wix_groups&utm_medium=community&utm_campaign=traction_partner_activation&utm_content=broker_accelerator#challenge"
+        },
+        {
+          "label": "Moonshine MoneyMakers",
+          "url": "https://traction-calculator.vercel.app/resources/?utm_source=wix_groups&utm_medium=community&utm_campaign=traction_partner_activation&utm_content=moneymakers#power-hour"
+        },
+        {
+          "label": "Capital Launchpad Network",
+          "url": "https://traction-calculator.vercel.app/?utm_source=wix_groups&utm_medium=community&utm_campaign=traction_partner_activation&utm_content=capital_launchpad"
+        },
+        {
+          "label": "AI Funnel Builders Lab",
+          "url": "https://traction-calculator.vercel.app/tools/?utm_source=wix_groups&utm_medium=community&utm_campaign=traction_partner_activation&utm_content=funnel_builders"
+        }
+      ]
     }
   ]
 }

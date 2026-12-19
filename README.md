@@ -104,3 +104,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 ## TRACTION Tools Hub
 
 [Explore all five tools](https://traction-calculator.vercel.app/tools/). The calculator remains at root. Each tool links to the shared directory and the next suggested workflow step.
+
+## Partner activation
+
+[Partner Activation Kit](https://traction-calculator.vercel.app/resources/partners/) provides sharing instructions, existing embeds, campaign links, copy-ready drafts and a reusable editorial calendar. No external content is published or scheduled by this release.

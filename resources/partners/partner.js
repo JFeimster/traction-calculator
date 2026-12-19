@@ -1,0 +1,1 @@
+'use strict';document.querySelectorAll('[data-partner-copy]').forEach(b=>b.addEventListener('click',async()=>{const f=document.getElementById(b.dataset.partnerCopy),s=b.nextElementSibling;try{await navigator.clipboard.writeText(f.value);s.textContent='Copied.';}catch{f.focus();f.select();s.textContent='Select and copy the highlighted text.';}}));

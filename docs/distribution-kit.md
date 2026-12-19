@@ -120,3 +120,7 @@ https://traction-calculator.vercel.app/?utm_source=partner&utm_medium=embed&utm_
 ```html
 <iframe src="https://traction-calculator.vercel.app/?utm_source=partner&amp;utm_medium=embed&amp;utm_campaign=traction_tools&amp;utm_content=traction-calculator" title="TRACTION Calculator" width="100%" height="1100" loading="lazy" style="border:0"></iframe>
 ```
+
+## Phase 05A — Partner activation
+
+Use the [canonical partner page](https://traction-calculator.vercel.app/resources/partners/) and its [downloadable kit](https://traction-calculator.vercel.app/resources/partners/partner-activation-kit.md) and [30-day calendar](https://traction-calculator.vercel.app/resources/partners/editorial-calendar.csv). Existing Edition 19 and tools campaign links are preserved. New partner campaign labels are recorded in `docs/campaigns.json`. Drafts require separate authorization for sending or publishing. Power Hour promotion refers to participant resources, not a scheduled live event.
