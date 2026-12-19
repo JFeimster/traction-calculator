@@ -682,5 +682,44 @@
     ],
     "web_bytes": 61308,
     "web_sha256": "043da63ae66f02e66d5ece6d64fcbb4ea2943c94f53c79d46a99162d4ad5668d"
+  },
+  {
+    "filename": "traction-academy-m06-i-cover.webp",
+    "alt": "TRACTION Academy M06 cover, showing an instructor in a workshop; I — Implement disciplined follow-up.",
+    "placement": "Module 06 cover",
+    "web": "assets/traction/academy/traction-academy-m06-i-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m06-i-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 211398,
+    "web_sha256": "98d4bb86a0118f6fd4dea7557378152c25d6de7ee9ac96d42925d528e20e3db0"
+  },
+  {
+    "filename": "traction-academy-m07-o-cover.webp",
+    "alt": "TRACTION Academy M07 cover, showing an instructor in a workshop; O — Observe the results.",
+    "placement": "Module 07 cover",
+    "web": "assets/traction/academy/traction-academy-m07-o-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m07-o-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 197550,
+    "web_sha256": "5a60b5a91af07639734ea8503435f05ffe8718a66074bb0679b9f6360a1df248"
+  },
+  {
+    "filename": "traction-academy-launch-campaign.webp",
+    "alt": "TRACTION Academy launch campaign artwork, showing an instructor outside a workshop.",
+    "placement": "Academy promotional section",
+    "web": "assets/traction/academy/traction-academy-launch-campaign.webp",
+    "repository_path": "assets/traction/academy/traction-academy-launch-campaign.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 199400,
+    "web_sha256": "c28e4d9556ec55fa38e972071b815e787de511104e4e60fca3bef7c68485a525"
   }
 ]

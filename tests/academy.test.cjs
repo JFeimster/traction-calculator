@@ -67,3 +67,19 @@ test('production artwork pairs and diagram equivalents are present', () => {
     assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),entry.web_sha256);
   }
 });
+
+test('approved Academy covers and campaign artwork appear in their intended sections', () => {
+  const manifest = JSON.parse(read('assets/traction/asset-manifest.json'));
+  const placements = [
+    ['resources/academy/modules/module-06.html', 'traction-academy-m06-i-cover.webp', 'academy-module-cover'],
+    ['resources/academy/modules/module-07.html', 'traction-academy-m07-o-cover.webp', 'academy-module-cover'],
+    ['resources/academy/index.html', 'traction-academy-launch-campaign.webp', 'Put your learning to work']
+  ];
+  for (const [page, filename, section] of placements) {
+    const html = read(page);
+    const image = `/assets/traction/academy/${filename}`;
+    assert.ok(html.includes(section));
+    assert.ok(html.indexOf(image) > html.indexOf(section), `${page}: ${filename}`);
+    assert.equal(manifest.filter(entry => entry.repository_path === image.slice(1)).length, 1);
+  }
+});
