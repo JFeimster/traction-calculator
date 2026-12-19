@@ -50,3 +50,7 @@ Narrow containers may need more height. No automatic parent-frame resizing is in
 [The Funding Agency Blueprint](https://www.linkedin.com/newsletters/the-funding-agency-blueprint-7327196925177327617/) · [Become a Business Funding Broker](https://tally.so/r/mOe658)
 
 Future improvements may include opt-in scenario comparison, reusable embeds and TRACTION companion resources. Keep the initial release static and dependency-free.
+
+## Resource hub
+
+`/resources/` contains the Edition 19 framework, six prompts, seven-day challenge and blank prospect registry. The calculator remains at `/`. Downloads are static Markdown and CSV files. Checklist progress is session-only. Run `node --test tests/*.test.cjs`.
