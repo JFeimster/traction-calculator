@@ -12,3 +12,43 @@
 .phase01-workbook .phase01-img{width:min(100%,128px)}
 .phase01-workbook>div{flex:1 1 160px;min-width:0}
 @media(max-width:700px){.phase01-feature{grid-template-columns:1fr}.phase01-kit-info{flex-basis:100%}.phase01-kit .kit-download{max-width:100%}}
+
+/* Phase 01.1 — compact navigation and resource layout */
+html{scroll-padding-top:76px}
+header{position:sticky;top:0;z-index:20;background:var(--bg)}
+header nav{max-width:1200px;padding:6px 20px;gap:12px;flex-wrap:nowrap}
+header .brand{white-space:nowrap;text-decoration:none;display:flex;align-items:center;padding-left:0}
+.desktop-nav{display:flex;align-items:center;gap:2px}
+.desktop-nav a,.mobile-links a{display:flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600;padding:10px}
+.desktop-nav a:hover,.mobile-links a:hover{background:var(--panel);border-radius:6px}
+header a[aria-current="page"]{color:var(--text)}
+.mobile-nav{display:none}
+main,footer{max-width:1200px}
+main{padding-top:0}
+.hero{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;padding:24px 0}
+.hero h1{font-size:clamp(32px,3.6vw,48px);line-height:1.1;letter-spacing:-.035em;margin:8px 0 12px}
+.hero p{margin:8px 0 16px;max-width:62ch}
+.hero .eyebrow{margin:0}
+.hero .actions{gap:8px}
+.actions a{text-decoration:none;display:inline-flex;align-items:center;padding:9px 12px;font-size:14px}
+section{padding:24px 0;scroll-margin-top:0}
+section>h2{margin:8px 0 16px;letter-spacing:-.02em}
+section>.eyebrow{margin:0 0 6px}
+.edition-art{margin:16px auto}
+.skip:focus{z-index:30;position:fixed}
+@media(max-width:960px){
+.desktop-nav{display:none}
+.mobile-nav{display:block;position:relative;margin:0;padding:0;border:0;background:transparent}
+.mobile-nav summary{min-height:44px;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;color:var(--accent)}
+.mobile-nav summary::after{content:"▾"}
+.mobile-nav[open] summary::after{content:"▴"}
+.mobile-links{position:absolute;right:0;top:calc(100% + 8px);width:min(260px,85vw);max-height:calc(100dvh - 80px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px;box-shadow:0 8px 24px #0005}
+}
+@media(max-width:700px){
+header nav{padding:6px 14px}
+.hero{grid-template-columns:1fr;gap:16px;padding:18px 0}
+.hero h1{font-size:clamp(30px,7vw,40px)}
+.hero img{max-width:520px}
+main{padding-top:0}
+section{padding:20px 0}
+}
