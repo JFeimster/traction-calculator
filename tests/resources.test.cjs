@@ -156,3 +156,9 @@ test('resource library contains nine illustrated download cards', () => {
     assert.ok(card.includes('class="resource-format"'));
   });
 });
+
+ test('Power Hour event feature preserves participant resources and uses approved local artwork', () => {
+ const h=read('resources/index.html'); const section=h.match(/<section id="power-hour"[\s\S]*?<\/section>/)[0];
+ for(const url of ['https://www.distilledfunding.com/event-details-registration/traction-live-prospecting-power-hour','/resources/downloads/traction-field-kit.zip','#prompts','/tools/prospect-intelligence/','/resources/downloads/prospect-registry-template.csv','/resources/downloads/source-verification-log.csv','/resources/downloads/activity-followup-log.csv','/','https://jasonfeimster.wixforms.com/f/7540054248306770950','https://jasonfeimster.wixforms.com/f/7540054252928893959','/resources/downloads/weekly-scorecard.csv','#challenge','/resources/academy/']) assert.ok(section.includes('href="'+url+'"'),url);
+ assert.ok(section.includes('src="/assets/traction/traction-power-hour.webp"'));assert.ok(!section.includes('meet.google.com'));assert.ok(JSON.parse(read('assets/traction/asset-manifest.json')).some(a=>a.repository_path==='assets/traction/traction-power-hour.webp'));
+ });

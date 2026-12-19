@@ -296,5 +296,27 @@
     ],
     "web_bytes": 64684,
     "git_blob_sha": "27397226b3a0314ca562a92ef1eb0f520b90b7f9"
+  },
+  {
+    "filename": "traction-power-hour.webp",
+    "alt": "TRACTION Prospecting Power Hour artwork featuring a 60-minute timer, prospecting notebook and commercial storefronts.",
+    "caption": "TRACTION Live — Prospecting Power Hour",
+    "placement": "Resource Hub live event hero",
+    "source": "Phase 02 Media Package — traction-power-hour-square-1080x1080.png",
+    "original_dimensions": [
+      1080,
+      1080
+    ],
+    "sha256": "0c39370c299289aa02aff85e8fe7d6b0ad7d6ccfa84ddde0148b10d15f7b6162",
+    "original_bytes": 2085457,
+    "web": "assets/traction/traction-power-hour.webp",
+    "repository_path": "assets/traction/traction-power-hour.webp",
+    "web_dimensions": [
+      900,
+      900
+    ],
+    "web_bytes": 222026,
+    "web_sha256": "9f6a4628d9a43637720bf0568982e4e88ccafb41f311b6effe2a2686eb6bd209",
+    "git_blob_sha": "89753664b765e5f6b671a59cc56284596cdf9eda"
   }
 ]
