@@ -318,5 +318,369 @@
     "web_bytes": 222026,
     "web_sha256": "9f6a4628d9a43637720bf0568982e4e88ccafb41f311b6effe2a2686eb6bd209",
     "git_blob_sha": "89753664b765e5f6b671a59cc56284596cdf9eda"
+  },
+  {
+    "filename": "traction-academy-cover.webp",
+    "alt": "TRACTION Academy industrial workshop cover; title and tagline also present as text.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 156422,
+    "web_sha256": "497a7dda53b3e0539b2753515181c13b32b4a3391555ff708458632fb1becbbc"
+  },
+  {
+    "filename": "traction-academy-m01-t-cover.webp",
+    "alt": "TRACTION Academy M01 cover, showing an instructor in a workshop; T — Target your territory.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m01-t-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m01-t-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 200228,
+    "web_sha256": "de77108a34529de8034eb0fa26829ee3c63d6c9285ccf214c413201f97f36b41"
+  },
+  {
+    "filename": "traction-academy-m02-r-cover.webp",
+    "alt": "TRACTION Academy M02 cover, showing an instructor in a workshop; R — Research real businesses.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m02-r-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m02-r-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 186404,
+    "web_sha256": "3f82dcd6fe2b8d1304bb24397e20f6e94dcef12d6a712e2886a553396b296a00"
+  },
+  {
+    "filename": "traction-academy-m03-a-cover.webp",
+    "alt": "TRACTION Academy M03 cover, showing an instructor in a workshop; A — Assemble your prospect pipeline.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m03-a-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m03-a-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 182074,
+    "web_sha256": "0cb93dc2b9c021b373c3bb39b9614c366262081a8e8b8dbe1ed4063312d4f3ee"
+  },
+  {
+    "filename": "traction-academy-m04-c-cover.webp",
+    "alt": "TRACTION Academy M04 cover, showing an instructor in a workshop; C — Craft relevant conversations.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m04-c-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m04-c-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 191936,
+    "web_sha256": "1e02709f471e947edbdf227caf7e926f90ccab0c7826cecb361ac86b642592e5"
+  },
+  {
+    "filename": "traction-academy-m05-t-cover.webp",
+    "alt": "TRACTION Academy M05 cover, showing an instructor in a workshop; T — Take the conversation offline.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m05-t-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m05-t-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 187402,
+    "web_sha256": "3b93e684b1a3c8566f6935ef87fb54779c69a89305f00a30f16eed1d65ec258a"
+  },
+  {
+    "filename": "traction-academy-m08-n-cover.webp",
+    "alt": "TRACTION Academy M08 cover, showing an instructor in a workshop; N — Normalize and duplicate the process.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m08-n-cover.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m08-n-cover.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 206656,
+    "web_sha256": "470b40d2f7b4140f2692ba8e4ffaf3c7b081d8f9031819a02c04cbfa0680002d"
+  },
+  {
+    "filename": "traction-academy-onboarding.webp",
+    "alt": "Welcome to TRACTION Academy, with an instructor at a workshop desk.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-onboarding.webp",
+    "repository_path": "assets/traction/academy/traction-academy-onboarding.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 219164,
+    "web_sha256": "e95a4bccd958e411c6634460b2d3b4ea903e831704a34e65e0f29dc99f8407da"
+  },
+  {
+    "filename": "traction-academy-resource-collection.webp",
+    "alt": "TRACTION Academy resource collection with workbooks and a laptop.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-resource-collection.webp",
+    "repository_path": "assets/traction/academy/traction-academy-resource-collection.webp",
+    "web_dimensions": [
+      1440,
+      810
+    ],
+    "web_bytes": 220924,
+    "web_sha256": "0ac14baa502cb07616b1d67cef2d074618e08301672a45f769a6c13c17d017fd"
+  },
+  {
+    "filename": "traction-academy-m01-territory-selection-and-inclusion-boundaries-corrected.webp",
+    "alt": "Your Territory Is Your Database: Target your territory. A decision boundary, not a purchased list.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m01-territory-selection-and-inclusion-boundaries-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m01-territory-selection-and-inclusion-boundaries-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 32688,
+    "web_sha256": "eef935ebb9928271030a3b82e5f36a5d1e87da63774f388a348c45f98737db71"
+  },
+  {
+    "filename": "traction-academy-m02-observation-to-verification-workflow-corrected.webp",
+    "alt": "Your AI Research Department: Research real businesses. AI organizes evidence. It cannot turn a guess into a fact.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m02-observation-to-verification-workflow-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m02-observation-to-verification-workflow-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 35110,
+    "web_sha256": "0482ee03951ee7750d4fa56063879a506a7a25d0a3a989f20a988ef2fc2092a7"
+  },
+  {
+    "filename": "traction-academy-m03-prospect-pipeline-architecture-corrected.webp",
+    "alt": "Building Your Prospecting Machine: Assemble your prospect pipeline. One canonical record. One accountable next action.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m03-prospect-pipeline-architecture-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m03-prospect-pipeline-architecture-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 35592,
+    "web_sha256": "7112c8e1b685f0a6ff7ce029208e66712c07cfd13b38a38afb9fe72e42c14044"
+  },
+  {
+    "filename": "traction-academy-m04-anatomy-of-a-relevant-introduction-corrected.webp",
+    "alt": "Conversations, Not Campaigns: Craft relevant conversations. Relevance beats volume. Truth beats manufactured familiarity.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m04-anatomy-of-a-relevant-introduction-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m04-anatomy-of-a-relevant-introduction-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 38026,
+    "web_sha256": "893701ff2b9ec9df1b41ede8593ea2b06797f7bd251ba49dd070879367a66917"
+  },
+  {
+    "filename": "traction-academy-m05-conversation-and-intake-handoff-corrected.webp",
+    "alt": "From Digital to Human: Take the conversation offline. A meaningful human exchange, not another automated sequence.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m05-conversation-and-intake-handoff-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m05-conversation-and-intake-handoff-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 34920,
+    "web_sha256": "6b8b16bf8850cecaf0e9eed61481bf816afc63ad2741450c9b5ea23336b9d16c"
+  },
+  {
+    "filename": "traction-academy-m06-follow-up-decision-tree-corrected.webp",
+    "alt": "Follow-Up Without Being Annoying: Implement disciplined follow-up. Follow-up is a decision, not a timer.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m06-follow-up-decision-tree-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m06-follow-up-decision-tree-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 36038,
+    "web_sha256": "21eb57cda44498745a92082a19b7670cb8511699238f550d2691bd2da04724a3"
+  },
+  {
+    "filename": "traction-academy-m07-conversion-funnel-and-measurement-model-corrected.webp",
+    "alt": "Run the Damn Numbers: Observe the results. Activity is not profitability. Expectations are not results.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m07-conversion-funnel-and-measurement-model-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m07-conversion-funnel-and-measurement-model-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 37756,
+    "web_sha256": "0b5eabbc0ed9d46835f8ea7336e87ab1c89dc92e3926faa5da71ed71eedb4379"
+  },
+  {
+    "filename": "traction-academy-m08-repeatable-operating-system-architecture-corrected.webp",
+    "alt": "Build It Once. Teach It Twice.: Normalize and duplicate the process. Document, test and teach a repeatable relationship-led workflow.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-m08-repeatable-operating-system-architecture-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-m08-repeatable-operating-system-architecture-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 36560,
+    "web_sha256": "aeaf91c0a08453ac1d94bb830b404943129ec909298360040387da56c8836634"
+  },
+  {
+    "filename": "traction-academy-capstone-corrected.webp",
+    "alt": "Your TRACTION Capstone: Assemble your operating playbook. Eight module artifacts become one redacted portfolio.",
+    "placement": "Academy learning resources",
+    "web": "assets/traction/academy/traction-academy-capstone-corrected.webp",
+    "repository_path": "assets/traction/academy/traction-academy-capstone-corrected.webp",
+    "web_dimensions": [
+      1600,
+      900
+    ],
+    "web_bytes": 40216,
+    "web_sha256": "c45fc16e11fe2e53d59b72073075016f9774a383093a5b78cd76ad72589e7608"
+  },
+  {
+    "filename": "traction-resource-research-and-assemble-editorial-desktop.webp",
+    "alt": "Research and assemble banner showing a laptop with business verification details and public-source prospect research workflow.",
+    "placement": "Resource Hub desktop",
+    "web": "assets/traction/resource-editorial/traction-resource-research-and-assemble-editorial-desktop.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-research-and-assemble-editorial-desktop.webp",
+    "web_dimensions": [
+      1200,
+      675
+    ],
+    "web_bytes": 132540,
+    "web_sha256": "5c8412cc6366bc6ae5b407e2ada689716c982695d5d0bbf73ea733fe3c9fe7b2"
+  },
+  {
+    "filename": "traction-resource-research-and-assemble-editorial-mobile.webp",
+    "alt": "Research and assemble banner showing a laptop with business verification details and public-source prospect research workflow.",
+    "placement": "Resource Hub mobile",
+    "web": "assets/traction/resource-editorial/traction-resource-research-and-assemble-editorial-mobile.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-research-and-assemble-editorial-mobile.webp",
+    "web_dimensions": [
+      800,
+      450
+    ],
+    "web_bytes": 68940,
+    "web_sha256": "d439c2233b33ad2b9440adbb376c43546d14d6bca9665778a11b223f42268c30"
+  },
+  {
+    "filename": "traction-resource-self-assessment-editorial-desktop.webp",
+    "alt": "TRACTION Tools self-assessment banner showing an operator reviewing a TRACTION scorecard at a tablet in a workshop.",
+    "placement": "Resource Hub desktop",
+    "web": "assets/traction/resource-editorial/traction-resource-self-assessment-editorial-desktop.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-self-assessment-editorial-desktop.webp",
+    "web_dimensions": [
+      1200,
+      675
+    ],
+    "web_bytes": 126638,
+    "web_sha256": "51c78e66818a8048c16b9a1923a2ba7065508db3b5da87fd284cf8fe6f4e67f4"
+  },
+  {
+    "filename": "traction-resource-self-assessment-editorial-mobile.webp",
+    "alt": "TRACTION Tools self-assessment banner showing an operator reviewing a TRACTION scorecard at a tablet in a workshop.",
+    "placement": "Resource Hub mobile",
+    "web": "assets/traction/resource-editorial/traction-resource-self-assessment-editorial-mobile.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-self-assessment-editorial-mobile.webp",
+    "web_dimensions": [
+      800,
+      450
+    ],
+    "web_bytes": 66064,
+    "web_sha256": "279569e2e57d77522d8a96aba62c9849d14cdb747f724c7b6b6c70e865ddfc9a"
+  },
+  {
+    "filename": "traction-resource-self-guided-learning-editorial-desktop.webp",
+    "alt": "Self-guided learning banner showing TRACTION Academy learning materials, workbook, and practical playbook imagery.",
+    "placement": "Resource Hub desktop",
+    "web": "assets/traction/resource-editorial/traction-resource-self-guided-learning-editorial-desktop.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-self-guided-learning-editorial-desktop.webp",
+    "web_dimensions": [
+      1200,
+      675
+    ],
+    "web_bytes": 142822,
+    "web_sha256": "cdbd6556fe4ec88e15fbe56d54d03425e69921aa316ebcdfc329124666dbd1f2"
+  },
+  {
+    "filename": "traction-resource-self-guided-learning-editorial-mobile.webp",
+    "alt": "Self-guided learning banner showing TRACTION Academy learning materials, workbook, and practical playbook imagery.",
+    "placement": "Resource Hub mobile",
+    "web": "assets/traction/resource-editorial/traction-resource-self-guided-learning-editorial-mobile.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-self-guided-learning-editorial-mobile.webp",
+    "web_dimensions": [
+      800,
+      450
+    ],
+    "web_bytes": 72870,
+    "web_sha256": "a7b7620ad053fde9ed6f6da7e45c809351783752dc47ab7c06c885a2f8f535da"
+  },
+  {
+    "filename": "traction-resource-target-your-territory-editorial-desktop.webp",
+    "alt": "Target your territory banner showing a commercial HVAC territory planning map, location markers, and focused market notes.",
+    "placement": "Resource Hub desktop",
+    "web": "assets/traction/resource-editorial/traction-resource-target-your-territory-editorial-desktop.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-target-your-territory-editorial-desktop.webp",
+    "web_dimensions": [
+      1200,
+      675
+    ],
+    "web_bytes": 136564,
+    "web_sha256": "141b121abfc255b2600ac9b17a0d4b90b05aceaaa4a43d3b1ac4bc385ad93f8b"
+  },
+  {
+    "filename": "traction-resource-target-your-territory-editorial-mobile.webp",
+    "alt": "Target your territory banner showing a commercial HVAC territory planning map, location markers, and focused market notes.",
+    "placement": "Resource Hub mobile",
+    "web": "assets/traction/resource-editorial/traction-resource-target-your-territory-editorial-mobile.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-target-your-territory-editorial-mobile.webp",
+    "web_dimensions": [
+      800,
+      450
+    ],
+    "web_bytes": 70764,
+    "web_sha256": "2292b63253ffbfcd0480156e9f8fe7f2485e83277f9e7163b423077a70d92d22"
+  },
+  {
+    "filename": "traction-resource-weekly-activity-editorial-desktop.webp",
+    "alt": "Weekly activity banner showing a handwritten activity plan with outreach, conversation, follow-up, and next-action checklist items.",
+    "placement": "Resource Hub desktop",
+    "web": "assets/traction/resource-editorial/traction-resource-weekly-activity-editorial-desktop.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-weekly-activity-editorial-desktop.webp",
+    "web_dimensions": [
+      1200,
+      675
+    ],
+    "web_bytes": 119814,
+    "web_sha256": "04d35cba56eed654824910a7680b152f9227d2a05082210fb50d87e03138b02c"
+  },
+  {
+    "filename": "traction-resource-weekly-activity-editorial-mobile.webp",
+    "alt": "Weekly activity banner showing a handwritten activity plan with outreach, conversation, follow-up, and next-action checklist items.",
+    "placement": "Resource Hub mobile",
+    "web": "assets/traction/resource-editorial/traction-resource-weekly-activity-editorial-mobile.webp",
+    "repository_path": "assets/traction/resource-editorial/traction-resource-weekly-activity-editorial-mobile.webp",
+    "web_dimensions": [
+      800,
+      450
+    ],
+    "web_bytes": 61308,
+    "web_sha256": "043da63ae66f02e66d5ece6d64fcbb4ea2943c94f53c79d46a99162d4ad5668d"
   }
 ]

@@ -44,3 +44,26 @@ test('published Academy enrollment is distinct from freely accessible resources'
   assert.equal(academy.enrollment.programId, '559d9fe1-7d2c-4140-8891-b4653cdbdf4e');
   assert.equal(academy.enrollment.access, 'private_approval_based');
 });
+
+test('production artwork pairs and diagram equivalents are present', () => {
+  const manifest = JSON.parse(read('assets/traction/asset-manifest.json'));
+  const hub = read('resources/index.html');
+  for (const slug of ['self-assessment','target-your-territory','weekly-activity','research-and-assemble','self-guided-learning']) {
+    for (const size of ['desktop','mobile']) {
+      const name = `traction-resource-${slug}-editorial-${size}.webp`;
+      assert.ok(hub.includes(name), name);
+      assert.ok(fs.existsSync(path.join(root, 'assets/traction/resource-editorial', name)), name);
+    }
+  }
+  for (let i=1;i<=8;i++) {
+    const page=read(`resources/academy/modules/module-${String(i).padStart(2,'0')}.html`);
+    assert.ok(page.includes('Diagram text equivalent'));
+    assert.match(page, /corrected\.webp/);
+  }
+  assert.ok(read('resources/academy/capstone.html').includes('Diagram text equivalent'));
+  for (const entry of manifest.filter(e => /assets\/traction\/(academy|resource-editorial)\//.test(e.repository_path || ''))) {
+    const bytes=fs.readFileSync(path.join(root, entry.repository_path));
+    assert.equal(bytes.length,entry.web_bytes);
+    assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),entry.web_sha256);
+  }
+});

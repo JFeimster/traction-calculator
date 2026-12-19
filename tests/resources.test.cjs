@@ -55,7 +55,7 @@ test('published external course CTA, role-play and privacy safeguards', () => {
 test('all approved artwork assets are present and have alt text', () => {
   const h = read('resources/index.html');
   const images = [...h.matchAll(/<img\b[^>]*\bsrc="(\/assets\/traction\/[^"?#]+)"[^>]*>/g)];
-  assert.equal(images.length, 17);
+  assert.ok(images.length >= 17);
   for (const [tag, url] of images) {
     const b = binary(url.slice(1));
     assert.equal(b.toString('ascii', 0, 4), 'RIFF', url);

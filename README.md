@@ -108,3 +108,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 ## Partner activation
 
 [Partner Activation Kit](https://traction-calculator.vercel.app/resources/partners/) provides sharing instructions, existing embeds, campaign links, copy-ready drafts and a reusable editorial calendar. No external content is published or scheduled by this release.
+
+### Academy and Resource Hub artwork
+
+Phase 03B.5C integrates five responsive Resource Hub artwork pairs and 18 optimized Academy images, including corrected diagrams with adjacent text equivalents. Module 06 and 07 covers remain text-only because their artwork needs further review; the campaign image is reserved for distribution. The onboarding page spells out the canonical stages. Artwork is displayed without cropping. The asset manifest records the imported files and checksums. Deployment and rendering status depend on the release checks, not this source record.
