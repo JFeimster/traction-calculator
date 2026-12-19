@@ -58,3 +58,7 @@ Future improvements may include opt-in scenario comparison, reusable embeds and 
 ## Edition 19 artwork and distribution
 
 Upload the five approved WebP files into `assets/traction/` using their original optimized filenames. The hub progressively reveals artwork when available, retaining the original hero otherwise. The Field Kit ZIP contains the four public operating resources; no internal editorial files are included.
+
+## Marketing distribution
+
+See [distribution kit](docs/distribution-kit.md), [campaign registry](docs/campaigns.json) and [reusable release template](docs/engineering-as-marketing.md). UTMs propagate only to internal tool navigation and the approved recruitment URL; no analytics collection or conversion reporting is implemented. Approved artwork now loads natively.

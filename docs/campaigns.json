@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "tool": "traction-calculator",
+  "campaign": "traction_edition_19",
+  "canonical": "https://traction-calculator.vercel.app/",
+  "resourceHub": "https://traction-calculator.vercel.app/resources/",
+  "measurement": {
+    "status": "not_instrumented",
+    "notes": "UTMs label links only. Tally capture and analytics reporting not verified. No tracking scripts or personal identifiers."
+  },
+  "links": [
+    {
+      "label": "LinkedIn newsletter",
+      "source": "linkedin",
+      "medium": "newsletter",
+      "content": "edition19",
+      "url": "https://traction-calculator.vercel.app/resources/?utm_source=linkedin&utm_medium=newsletter&utm_campaign=traction_edition_19&utm_content=edition19"
+    },
+    {
+      "label": "LinkedIn post",
+      "source": "linkedin",
+      "medium": "social",
+      "content": "launch",
+      "url": "https://traction-calculator.vercel.app/resources/?utm_source=linkedin&utm_medium=social&utm_campaign=traction_edition_19&utm_content=launch"
+    },
+    {
+      "label": "Partner email",
+      "source": "partner",
+      "medium": "email",
+      "content": "field_kit",
+      "url": "https://traction-calculator.vercel.app/resources/?utm_source=partner&utm_medium=email&utm_campaign=traction_edition_19&utm_content=field_kit"
+    },
+    {
+      "label": "Moonshine blog",
+      "source": "distilledfunding",
+      "medium": "referral",
+      "content": "article",
+      "url": "https://traction-calculator.vercel.app/resources/?utm_source=distilledfunding&utm_medium=referral&utm_campaign=traction_edition_19&utm_content=article"
+    },
+    {
+      "label": "Email newsletter",
+      "source": "fab",
+      "medium": "email",
+      "content": "edition19",
+      "url": "https://traction-calculator.vercel.app/resources/?utm_source=fab&utm_medium=email&utm_campaign=traction_edition_19&utm_content=edition19"
+    },
+    {
+      "label": "Website embed",
+      "source": "partner",
+      "medium": "embed",
+      "content": "calculator",
+      "url": "https://traction-calculator.vercel.app/?utm_source=partner&utm_medium=embed&utm_campaign=traction_edition_19&utm_content=calculator"
+    }
+  ]
+}
