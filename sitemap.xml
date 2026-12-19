@@ -2,4 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://traction-calculator.vercel.app/</loc></url>
   <url><loc>https://traction-calculator.vercel.app/resources/</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/onboarding.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/worksheets.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/capstone.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-01.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-02.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-03.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-04.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-05.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-06.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-07.html</loc></url>
+  <url><loc>https://traction-calculator.vercel.app/resources/academy/modules/module-08.html</loc></url>
 </urlset>

@@ -109,3 +109,5 @@ section{padding:20px 0}
 .editorial-attribution p{margin:8px 0}
 @media(max-width:700px){.editorial-section .editorial-split{padding:14px;gap:20px}}
 @media(prefers-reduced-motion:reduce){.prompt-chevron{transition:none}}
+
+.academy-pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px 0}.academy-pager a{padding:12px}main textarea{min-height:120px}@media print{header,.subnav,.academy-pager,footer{display:none}body,main,section,article,textarea{background:#fff;color:#111}p{color:#222}textarea{border:1px solid #777}}

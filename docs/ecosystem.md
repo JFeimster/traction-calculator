@@ -7,7 +7,7 @@ One methodology, multiple delivery formats. The [framework](traction-framework.m
 | TRACTION Tools | Calculator, resource hub and Field Kit | Implemented repository assets; runtime verification separate |
 | Field Challenge | Structured seven-day learning experience | [Published free Wix program](https://www.distilledfunding.com/challenge-page/traction-seven-day-field-challenge); participant acceptance testing pending |
 | TRACTION Live | Power Hour, demonstrations and accountability | Proposed |
-| TRACTION Academy | Eight-module self-paced learning | Proposed |
+| TRACTION Academy | Eight-module self-paced learning resources | Implemented in repository; pilot validation and production verification separate |
 | TRACTION Lab | Community experiments and peer accountability | Proposed; use existing communities first |
 | Field Guides / Diaries | Industry playbooks and documented experiments | Proposed |
 | TRACTION Copilot | Unified AI implementation assistant | Later concept |

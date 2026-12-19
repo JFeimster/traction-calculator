@@ -9,7 +9,7 @@ This is a proposed sequence, not a release schedule or enrollment announcement. 
 | 00 | Baseline and distribution readiness | Browser, mobile, downloads, copy, embeds and links checked or blockers recorded |
 | 01 | Seven-Day Field Challenge | Seven lessons, assignments and facilitator-ready package; pilot outcomes recorded before expansion |
 | 02 | TRACTION Live | Tested Prospecting Power Hour and reusable facilitator kit |
-| 03 | TRACTION Academy | Eight lessons, exercises, assessment rubric and tested learner journey |
+| 03 | TRACTION Academy | Eight lessons, exercises and assessment rubric implemented; learner journey and pilot outcomes remain unvalidated |
 | 04 | Tools and engineering | Prioritize Score, Territory Planner, Activity Planner and Prospect Intelligence; each utility has transparent assumptions and tested interfaces |
 | 05 | Community, media and industry editions | Repeatable content cadence, practical community activities and demonstrated engagement |
 | 06 | Commercialization and team deployment | Validated demand, delivery costs, terms and skills assessment |

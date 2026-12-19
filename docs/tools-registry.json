@@ -219,6 +219,15 @@
       "path": "/resources/downloads/operating-workflow.md",
       "source": "resources/downloads/operating-workflow.md",
       "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "traction-academy",
+      "name": "TRACTION Academy",
+      "status": "implemented",
+      "kind": "resource",
+      "path": "/resources/academy/",
+      "source": "resources/academy/index.html",
+      "verification": "source_present_runtime_checks_outstanding"
     }
   ]
 }

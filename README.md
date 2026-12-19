@@ -80,3 +80,7 @@ The five approved WebP files are already stored in `assets/traction/` under thei
 ## Marketing distribution
 
 See [distribution kit](docs/distribution-kit.md), [campaign registry](docs/campaigns.json) and [reusable release template](docs/engineering-as-marketing.md). UTMs propagate only to internal tool navigation and the approved recruitment URL; no analytics collection or conversion reporting is implemented. Approved artwork now loads natively.
+
+## TRACTION Academy
+
+The static [Academy](/resources/academy/) provides eight modules, onboarding, worksheets, self-assessment rubrics and a capstone. It reuses the Field Kit, prompt pack, Field Challenge and calculator. Learning progress and review are not hosted. Curriculum and scoring remain unvalidated by a pilot.
