@@ -76,3 +76,47 @@ Turn your goals into daily work. Plan capacity before scaling: https://traction-
 ## Prospect Intelligence Assistant (draft promotion)
 
 Research first. Reach out second. Prepare source-backed research briefs: https://traction-calculator.vercel.app/tools/prospect-intelligence/
+
+## TRACTION Tools Hub
+
+Share https://traction-calculator.vercel.app/tools/ or the campaign-labeled links below. Existing Edition 19 links remain unchanged. Labels do not establish analytics or commissions.
+
+### TRACTION Score
+
+https://traction-calculator.vercel.app/tools/traction-score/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=traction-score
+
+```html
+<iframe src="https://traction-calculator.vercel.app/tools/traction-score/?utm_source=partner&amp;utm_medium=embed&amp;utm_campaign=traction_tools&amp;utm_content=traction-score" title="TRACTION Score" width="100%" height="1100" loading="lazy" style="border:0"></iframe>
+```
+
+### Territory Planner
+
+https://traction-calculator.vercel.app/tools/territory-planner/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=territory-planner
+
+```html
+<iframe src="https://traction-calculator.vercel.app/tools/territory-planner/?utm_source=partner&amp;utm_medium=embed&amp;utm_campaign=traction_tools&amp;utm_content=territory-planner" title="Territory Planner" width="100%" height="1100" loading="lazy" style="border:0"></iframe>
+```
+
+### Prospect Intelligence Assistant
+
+https://traction-calculator.vercel.app/tools/prospect-intelligence/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=prospect-intelligence
+
+```html
+<iframe src="https://traction-calculator.vercel.app/tools/prospect-intelligence/?utm_source=partner&amp;utm_medium=embed&amp;utm_campaign=traction_tools&amp;utm_content=prospect-intelligence" title="Prospect Intelligence Assistant" width="100%" height="1100" loading="lazy" style="border:0"></iframe>
+```
+
+### Activity Planner
+
+https://traction-calculator.vercel.app/tools/activity-planner/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=activity-planner
+
+```html
+<iframe src="https://traction-calculator.vercel.app/tools/activity-planner/?utm_source=partner&amp;utm_medium=embed&amp;utm_campaign=traction_tools&amp;utm_content=activity-planner" title="Activity Planner" width="100%" height="1100" loading="lazy" style="border:0"></iframe>
+```
+
+### TRACTION Calculator
+
+https://traction-calculator.vercel.app/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=traction-calculator
+
+```html
+<iframe src="https://traction-calculator.vercel.app/?utm_source=partner&amp;utm_medium=embed&amp;utm_campaign=traction_tools&amp;utm_content=traction-calculator" title="TRACTION Calculator" width="100%" height="1100" loading="lazy" style="border:0"></iframe>
+```

@@ -15,7 +15,9 @@
       "path": "/",
       "source": "index.html",
       "stage": "O",
-      "verification": "source_present_runtime_checks_outstanding"
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/",
+      "frameworkAssociation": "O — Observe the results"
     },
     {
       "id": "resource-hub",
@@ -77,7 +79,9 @@
       "source": "tools/traction-score/index.html",
       "methodologyVersion": "0.1-unvalidated",
       "verification": "source_present_runtime_checks_outstanding",
-      "dataBoundary": "browser_memory_only"
+      "dataBoundary": "browser_memory_only",
+      "hubPath": "/tools/",
+      "frameworkAssociation": "All eight stages"
     },
     {
       "id": "territory-planner",
@@ -89,7 +93,9 @@
       "path": "/tools/territory-planner/",
       "source": "tools/territory-planner/index.html",
       "dataBoundary": "browser_memory_only",
-      "verification": "source_present_runtime_checks_outstanding"
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/",
+      "frameworkAssociation": "T — Target your territory"
     },
     {
       "id": "activity-planner",
@@ -101,7 +107,9 @@
       "path": "/tools/activity-planner/",
       "source": "tools/activity-planner/index.html",
       "dataBoundary": "browser_memory_only",
-      "verification": "source_present_runtime_checks_outstanding"
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/",
+      "frameworkAssociation": "I — Implement disciplined follow-up · O — Observe the results"
     },
     {
       "id": "prospect-intelligence",
@@ -113,7 +121,9 @@
       "path": "/tools/prospect-intelligence/",
       "source": "tools/prospect-intelligence/index.html",
       "dataBoundary": "browser_memory_only",
-      "verification": "source_present_runtime_checks_outstanding"
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/",
+      "frameworkAssociation": "R — Research real businesses · A — Assemble your prospect pipeline"
     },
     {
       "id": "outreach-studio",
@@ -250,6 +260,22 @@
         "instructionalSteps": 36,
         "verification": "owner_reported"
       }
+    },
+    {
+      "id": "tools-hub",
+      "name": "TRACTION Tools Hub",
+      "status": "implemented",
+      "kind": "resource",
+      "path": "/tools/",
+      "source": "tools/index.html",
+      "resourceIds": [
+        "traction-score",
+        "territory-planner",
+        "prospect-intelligence",
+        "activity-planner",
+        "traction-calculator"
+      ],
+      "verification": "source_present_runtime_checks_outstanding"
     }
   ]
 }

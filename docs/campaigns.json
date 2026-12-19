@@ -51,5 +51,37 @@
       "content": "calculator",
       "url": "https://traction-calculator.vercel.app/?utm_source=partner&utm_medium=embed&utm_campaign=traction_edition_19&utm_content=calculator"
     }
+  ],
+  "additionalCampaigns": [
+    {
+      "campaign": "traction_tools",
+      "measurement": "not_instrumented",
+      "links": [
+        {
+          "label": "Tools Hub",
+          "url": "https://traction-calculator.vercel.app/tools/?utm_source=partner&utm_medium=referral&utm_campaign=traction_tools&utm_content=hub"
+        },
+        {
+          "label": "TRACTION Score",
+          "url": "https://traction-calculator.vercel.app/tools/traction-score/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=traction-score"
+        },
+        {
+          "label": "Territory Planner",
+          "url": "https://traction-calculator.vercel.app/tools/territory-planner/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=territory-planner"
+        },
+        {
+          "label": "Prospect Intelligence Assistant",
+          "url": "https://traction-calculator.vercel.app/tools/prospect-intelligence/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=prospect-intelligence"
+        },
+        {
+          "label": "Activity Planner",
+          "url": "https://traction-calculator.vercel.app/tools/activity-planner/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=activity-planner"
+        },
+        {
+          "label": "TRACTION Calculator",
+          "url": "https://traction-calculator.vercel.app/?utm_source=partner&utm_medium=embed&utm_campaign=traction_tools&utm_content=traction-calculator"
+        }
+      ]
+    }
   ]
 }

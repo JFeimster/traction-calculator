@@ -100,3 +100,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 ## TRACTION Prospect Intelligence Assistant
 
 [Prospect Intelligence Assistant](https://traction-calculator.vercel.app/tools/prospect-intelligence/) formats research prompts and reviewable prospect records locally. See [methodology](docs/prospect-intelligence.md).
+
+## TRACTION Tools Hub
+
+[Explore all five tools](https://traction-calculator.vercel.app/tools/). The calculator remains at root. Each tool links to the shared directory and the next suggested workflow step.

@@ -1,0 +1,1 @@
+'use strict';document.querySelectorAll('[data-embed-copy]').forEach(b=>b.addEventListener('click',async()=>{const f=document.getElementById(b.dataset.embedCopy),s=b.nextElementSibling;try{await navigator.clipboard.writeText(f.value);s.textContent=' Copied.';}catch{f.focus();f.select();s.textContent=' Select and copy the highlighted text.';}}));

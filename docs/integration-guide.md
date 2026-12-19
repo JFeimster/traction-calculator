@@ -24,3 +24,7 @@ The existing `traction_edition_19` campaign is preserved. Bounded UTM labels are
 The existing Vercel project is linked to main. Preserve `vercel.json`, canonical URLs, sitemap, security headers and the current static architecture. The current content security policy has `connect-src 'none'`; external network integrations would require a justified, approved design change. Do not weaken security headers merely to enable a proposed integration.
 
 Run `node --test tests/*.test.cjs` with Node 18+ for functional changes. Check browser behavior, mobile layout, downloads, clipboard, embeds, link destinations and deployed commit. Document unsupported checks. A successful source commit or READY deployment alone does not prove runtime behavior. Manual deployment and external changes require explicit authorization.
+
+## Tools directory
+
+The canonical directory is https://traction-calculator.vercel.app/tools/. All five existing tools retain their original routes. The directory provides direct links and copyable iframe examples. Use normal links as the default; host-specific clipboard, print, iframe and mobile behavior require host testing. No new infrastructure or analytics.
