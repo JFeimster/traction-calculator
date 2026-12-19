@@ -1,3 +1,5 @@
+<img width="1200" height="630" alt="social-preview" src="https://github.com/user-attachments/assets/73b3a282-d7f1-4499-8241-7378dbe0a774" />
+
 # TRACTION Calculator
 
 A free, independently deployable AI prospecting economics calculator from The Funding Agency Blueprint (Moonshine Capital). Model campaign outcomes before scaling; assumptions are illustrative, not income predictions or lending decisions.
