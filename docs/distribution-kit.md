@@ -60,3 +60,7 @@ Use the existing resource hub as the canonical destination for the free toolkit.
 | Newsletter, blog and video | Field Guides, Diaries and training derivatives | Explore the relevant canonical resource |
 
 Except for the published Field Challenge program, these delivery extensions remain proposed, not published events, active courses or guaranteed platform capabilities. Use real documented outcomes, not invented case studies. Keep future campaigns separate from the existing `traction_edition_19` campaign; register only verified destinations and approved campaign labels. Do not repurpose the existing recruitment URL as an unverified course enrollment destination. Preserve all existing campaign links. Draft and review materials before separately authorized distribution. For commercial outreach use accurate identity and appropriate disclosures, postal address and opt-out instructions; respect channel permissions.
+
+## TRACTION Score (draft promotion)
+
+Eight stages. One score. One practical place to start. Free, ungated, unvalidated self-assessment: https://traction-calculator.vercel.app/tools/traction-score/

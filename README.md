@@ -84,3 +84,7 @@ See [distribution kit](docs/distribution-kit.md), [campaign registry](docs/campa
 ## TRACTION Academy
 
 The static [Academy](/resources/academy/) provides eight modules, onboarding, worksheets, self-assessment rubrics and a capstone. It reuses the Field Kit, prompt pack, Field Challenge and calculator. The resources remain freely accessible. The separate [free Wix Academy](https://www.distilledfunding.com/challenge-page/traction-academy) is self-paced with private, approval-based enrollment. Practical artifacts are retained locally for human review; this site does not host submissions or review. Curriculum and scoring remain unvalidated by a pilot.
+
+## TRACTION Score
+
+[TRACTION Score](https://traction-calculator.vercel.app/tools/traction-score/) is a free, browser-only eight-stage self-assessment. See [methodology](docs/traction-score-methodology.md). Illustrative and unvalidated; not a readiness or funding score.

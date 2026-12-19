@@ -71,10 +71,13 @@
       "name": "TRACTION Score",
       "purpose": "Assess eight-stage operational maturity",
       "priority": "priority",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/traction-score/",
+      "source": "tools/traction-score/index.html",
+      "methodologyVersion": "0.1-unvalidated",
+      "verification": "source_present_runtime_checks_outstanding",
+      "dataBoundary": "browser_memory_only"
     },
     {
       "id": "territory-planner",
