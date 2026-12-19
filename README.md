@@ -1,8 +1,22 @@
 <img width="1200" height="630" alt="social-preview" src="https://github.com/user-attachments/assets/73b3a282-d7f1-4499-8241-7378dbe0a774" />
 
-# TRACTION Calculator
+# TRACTION | AI-Powered Business Development
 
-A free, independently deployable AI prospecting economics calculator from The Funding Agency Blueprint (Moonshine Capital). Model campaign outcomes before scaling; assumptions are illustrative, not income predictions or lending decisions.
+**Find opportunities. Build relationships. Create momentum.**
+
+TRACTION is a repeatable business development methodology introduced in Edition 19 of The Funding Agency Blueprint (Moonshine Capital). Initially designed for independent funding brokers, affiliates and agency owners, it combines AI-assisted research and organization with meaningful human conversations.
+
+**Automate the workload. Not the relationship.**
+
+This repository contains TRACTION Tools: the free, independently deployable AI prospecting economics calculator and companion resource hub. Model campaign outcomes before scaling; assumptions are illustrative, not income predictions or lending decisions.
+
+## Framework
+
+The eight stages are Target your territory; Research real businesses; Assemble your prospect pipeline; Craft relevant conversations; Take the conversation offline; Implement disciplined follow-up; Observe the results; and Normalize and duplicate the process. See the [downloadable framework](resources/downloads/traction-framework.md).
+
+## Ecosystem status
+
+Available now: calculator, resource hub, six AI prompts, seven-day self-directed challenge, blank prospect registry and downloadable Field Kit. Proposed extensions include a structured Field Challenge program, TRACTION Live workshops, Academy curriculum, community activities, industry Field Guides, additional tools, Copilot and team training. These are development directions, not available products or enrollment offers. Validate participant needs and reuse existing delivery infrastructure before expanding.
 
 ## Use
 Open index.html directly in a modern browser, or serve the repository root with `python -m http.server 8000`. No install, API, database, login or build is required. Inputs stay in the browser. Copy a scenario summary or print/save as PDF. Clipboard access may require HTTPS; a manual copy fallback is provided.
@@ -27,10 +41,14 @@ Rates are percentages, not probabilities estimated by TRACTION. Fractional deals
 - sitemap.xml — canonical production URL
 - vercel.json — static security response headers
 - tests/calculator.test.cjs — built-in Node test runner, no dependencies
-- AGENTS.md — scoped maintenance guidance
+- AGENTS.md — scoped development and maintenance guidance
+- resources/ — resource hub, static downloads, checklist and campaign forwarding
+- assets/traction/ — approved optimized artwork and asset manifest
+- tests/resources.test.cjs — resource integrity checks
+- docs/ — distribution kit, campaign registry and reusable release template
 
 ## Test
-Run `node --test tests/calculator.test.cjs` using Node 18+. Check keyboard navigation, invalid values, reset, copy fallback, print and narrow layouts in a browser.
+Run `node --test tests/*.test.cjs` using Node 18+. For calculator-specific changes, `node --test tests/calculator.test.cjs` remains available. Check keyboard navigation, invalid values, reset, copy fallback, print and narrow layouts in a browser.
 
 ## Production
 [Open the live TRACTION Calculator](https://traction-calculator.vercel.app/)
@@ -49,7 +67,7 @@ Narrow containers may need more height. No automatic parent-frame resizing is in
 ## Resources
 [The Funding Agency Blueprint](https://www.linkedin.com/newsletters/the-funding-agency-blueprint-7327196925177327617/) · [Become a Business Funding Broker](https://tally.so/r/mOe658)
 
-Future improvements may include opt-in scenario comparison, reusable embeds and TRACTION companion resources. Keep the initial release static and dependency-free.
+Future improvements may include opt-in scenario comparison, reusable embeds and TRACTION companion tools such as a self-assessment, territory planner and activity planner. Keep the current implementation static and dependency-free unless a validated requirement and explicit approval justify a change.
 
 ## Resource hub
 
@@ -57,7 +75,7 @@ Future improvements may include opt-in scenario comparison, reusable embeds and 
 
 ## Edition 19 artwork and distribution
 
-Upload the five approved WebP files into `assets/traction/` using their original optimized filenames. The hub progressively reveals artwork when available, retaining the original hero otherwise. The Field Kit ZIP contains the four public operating resources; no internal editorial files are included.
+The five approved WebP files are already stored in `assets/traction/` under their original optimized filenames. Preserve these files and their manifest; approved artwork loads natively. The Field Kit ZIP contains the four public operating resources; no internal editorial files are included.
 
 ## Marketing distribution
 

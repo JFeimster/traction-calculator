@@ -15,3 +15,13 @@
 Tool ID | canonical URL | resource URL | audience | problem | primary CTA | secondary CTA | campaign ID | distribution channels | artwork | measurement status | release commit | verified date | next experiment
 
 Default: static, ungated, no new dependencies, no tracking without approval. Reuse existing analytics and CRM only after explicit authorization and verification.
+
+## TRACTION ecosystem application
+
+Apply this template to a new tool, learning resource or live training derivative without treating each as a separate product infrastructure. Start with a defined participant outcome, one practical exercise, one usable artifact and a validation step. Reuse the existing static resource hub, approved artwork, prompts and Field Kit. Educational delivery through existing community, program or event channels is a proposed extension; confirm capabilities before implementation.
+
+For a live session, prepare one canonical facilitator resource and derive the recording, short clips, newsletter, blog article, group discussion, partner email, course lesson and prompt or worksheet as appropriate. Link derivatives to their source and distinguish drafts from published materials. Keep the existing Edition 19 campaign intact; create additional campaign entries only when destinations and scope are confirmed.
+
+For educational releases, measure enrollment, starts, completion, reviewed deliverables, feedback and repeat participation where evidence is available. For prospecting, use consistent cohorts, unique prospects, meaningful conversations, applications, funded outcomes, opt-outs, time and costs. Reward quality and repeatability rather than mass outreach. Proposed scoring rubrics, prices and outcomes remain hypotheses until validated. No guaranteed funding or earnings claims.
+
+Document actual implementation and verification status. Do not treat source inspection, a successful commit or a READY deployment as proof of browser behavior. Keep internal editorial archives, private project instructions and sensitive information outside the public repository. Documentation-only alignment does not justify changes to runtime files, infrastructure or deployment configuration.
