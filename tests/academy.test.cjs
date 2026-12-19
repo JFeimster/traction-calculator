@@ -30,3 +30,17 @@ test('Academy local links resolve and key resources are discoverable', () => {
   assert.ok(read('resources/index.html').includes('href="/resources/academy/"'));
   assert.ok(read('resources/academy/capstone.html').includes('does not assess submissions'));
 });
+
+test('published Academy enrollment is distinct from freely accessible resources', () => {
+  const url = 'https://www.distilledfunding.com/challenge-page/traction-academy';
+  for (const file of ['resources/index.html', 'resources/academy/index.html', 'resources/academy/onboarding.html', 'resources/academy/capstone.html']) {
+    const html = read(file);
+    assert.ok(html.includes(`href="${url}">Join TRACTION Academy — Free</a>`), file);
+    assert.ok(html.includes('freely accessible without enrollment'), file);
+    assert.ok(html.includes('enrollment requires approval'), file);
+  }
+  const academy = JSON.parse(read('docs/tools-registry.json')).tools.find(t => t.id === 'traction-academy');
+  assert.equal(academy.enrollment.url, url);
+  assert.equal(academy.enrollment.programId, '559d9fe1-7d2c-4140-8891-b4653cdbdf4e');
+  assert.equal(academy.enrollment.access, 'private_approval_based');
+});

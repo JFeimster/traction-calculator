@@ -227,7 +227,20 @@
       "kind": "resource",
       "path": "/resources/academy/",
       "source": "resources/academy/index.html",
-      "verification": "source_present_runtime_checks_outstanding"
+      "verification": "source_present_runtime_checks_outstanding",
+      "enrollment": {
+        "url": "https://www.distilledfunding.com/challenge-page/traction-academy",
+        "provider": "Wix",
+        "programId": "559d9fe1-7d2c-4140-8891-b4653cdbdf4e",
+        "publicationStatus": "published",
+        "publicationDate": "2026-12-19",
+        "price": "free",
+        "access": "private_approval_based",
+        "format": "self_paced",
+        "sections": 10,
+        "instructionalSteps": 36,
+        "verification": "owner_reported"
+      }
     }
   ]
 }
