@@ -54,3 +54,7 @@ Future improvements may include opt-in scenario comparison, reusable embeds and 
 ## Resource hub
 
 `/resources/` contains the Edition 19 framework, six prompts, seven-day challenge and blank prospect registry. The calculator remains at `/`. Downloads are static Markdown and CSV files. Checklist progress is session-only. Run `node --test tests/*.test.cjs`.
+
+## Edition 19 artwork and distribution
+
+Upload the five approved WebP files into `assets/traction/` using their original optimized filenames. The hub progressively reveals artwork when available, retaining the original hero otherwise. The Field Kit ZIP contains the four public operating resources; no internal editorial files are included.
