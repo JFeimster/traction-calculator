@@ -47,16 +47,16 @@ Allow scrolling; adjust height on mobile. Use a normal link if the host blocks i
 
 UTMs are labels, not analytics. Only approved bounded campaign parameters propagate to internal pages and recruitment. Tally hidden-field capture must be verified separately. No partner commission attribution is implied.
 
-## Ecosystem distribution extensions (proposed)
+## Ecosystem distribution extensions
 
-Use the existing resource hub as the canonical destination for the free toolkit. As educational products become available, reuse approved Moonshine Capital distribution channels rather than duplicating communities or learning infrastructure. Verify platform capabilities and actual enrollment or event URLs before promotion.
+Use the existing resource hub as the canonical destination for the free toolkit. The free [Seven-Day Field Challenge](https://www.distilledfunding.com/challenge-page/traction-seven-day-field-challenge) is published in Wix; participant acceptance testing remains outstanding. Reuse approved Moonshine Capital distribution channels rather than duplicating communities or learning infrastructure. Verify platform capabilities and actual enrollment or event URLs before promotion.
 
 | Channel | Proposed distribution format | Participant next action |
 |---|---|---|
 | Existing community groups | Field Intel, prompt demonstrations and challenge discussions | Complete a practical exercise |
-| Online programs | Seven-Day Field Challenge and Academy lessons | Produce a reviewed deliverable |
+| Online programs | Published Seven-Day Field Challenge; Academy lessons proposed | Produce a reviewed deliverable |
 | Live training | Prospecting Power Hour, Live Lab and calculator workshop | Research, organize and review a prospecting workflow |
 | Partner channels | Toolkit links, approved embeds and facilitator materials | Implement or teach the framework |
 | Newsletter, blog and video | Field Guides, Diaries and training derivatives | Explore the relevant canonical resource |
 
-These formats are proposed, not published events, active courses or guaranteed platform capabilities. Use real documented outcomes, not invented case studies. Keep future campaigns separate from the existing `traction_edition_19` campaign; register only verified destinations and approved campaign labels. Do not repurpose the existing recruitment URL as an unverified course enrollment destination. Preserve all existing campaign links. Draft and review materials before separately authorized distribution. For commercial outreach use accurate identity and appropriate disclosures, postal address and opt-out instructions; respect channel permissions.
+Except for the published Field Challenge program, these delivery extensions remain proposed, not published events, active courses or guaranteed platform capabilities. Use real documented outcomes, not invented case studies. Keep future campaigns separate from the existing `traction_edition_19` campaign; register only verified destinations and approved campaign labels. Do not repurpose the existing recruitment URL as an unverified course enrollment destination. Preserve all existing campaign links. Draft and review materials before separately authorized distribution. For commercial outreach use accurate identity and appropriate disclosures, postal address and opt-out instructions; respect channel permissions.

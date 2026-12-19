@@ -2,6 +2,8 @@
 
 This is a proposed sequence, not a release schedule or enrollment announcement. Existing software is listed in [tools-registry.json](tools-registry.json). Prioritize participant outcomes and reuse existing infrastructure.
 
+**Phase 01 status (December 19, 2026):** the seven-day Wix program is published with seven lessons and seven assessments. The [Phase 01 resource update](phase01-release.md) is prepared at source level; browser download and enrollment checks, participant feedback and pilot outcomes remain outstanding. The Phase 01 exit criterion is not yet satisfied.
+
 | Phase | Scope | Exit criterion |
 |---|---|---|
 | 00 | Baseline and distribution readiness | Browser, mobile, downloads, copy, embeds and links checked or blockers recorded |

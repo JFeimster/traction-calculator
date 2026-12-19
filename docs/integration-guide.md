@@ -4,14 +4,16 @@
 
 - Calculator: https://traction-calculator.vercel.app/
 - Resource hub: https://traction-calculator.vercel.app/resources/
+- Published free Wix course: https://www.distilledfunding.com/challenge-page/traction-seven-day-field-challenge (participant runtime verification pending).
 - Public resources and source paths: [tools registry](tools-registry.json).
+- Phase 01 participant downloads: [release notes](phase01-release.md).
 - Campaign links and approved artwork: [distribution kit](distribution-kit.md) and [campaign registry](campaigns.json).
 
 Static HTML/CSS/JS runs without installation, a build command, database, authentication or API keys. Serve the repository root locally with `python -m http.server 8000`. Calculator inputs remain in the browser; checklist progress is session-only. No API, webhook, CRM synchronization, automatic iframe resizing or analytics integration is implemented.
 
 ## Embedding and delivery
 
-Use the existing [embed snippet in the distribution kit](distribution-kit.md#embed). Provide a full-screen link as fallback, accessible title, adequate height and scrolling. Check narrow screens and clipboard behavior in the actual host. Wix groups, programs, events and bookings are potential delivery channels; verify capabilities before using them. Do not create duplicate learning or community infrastructure.
+Use the existing [embed snippet in the distribution kit](distribution-kit.md#embed). Provide a full-screen link as fallback, accessible title, adequate height and scrolling. Check narrow screens and clipboard behavior in the actual host. Wix Online Programs hosts the published Field Challenge; the Resource Hub CTA is an ordinary external link. Groups, events and bookings remain potential companion delivery channels; verify capabilities and participant experience before use. Do not create duplicate learning or community infrastructure.
 
 ## Attribution
 

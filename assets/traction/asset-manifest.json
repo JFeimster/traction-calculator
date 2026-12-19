@@ -98,5 +98,68 @@
     ],
     "original_bytes": 3203028,
     "web_bytes": 217040
+  },
+  {
+    "filename": "field-challenge-cover.webp",
+    "alt": "Course cover featuring a commercial service truck and smartphone prospecting dashboard.",
+    "caption": "Collection A — Master Cover",
+    "placement": "Published Field Challenge enrollment card",
+    "original_dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "4d7178e2de4ec688c208126164b6d35b0171fd03245659b6fc8a3a082528d0a6",
+    "source": "Collection A — Master Cover",
+    "web": "assets/traction/field-challenge-cover.webp",
+    "repository_path": "assets/traction/field-challenge-cover.webp",
+    "web_dimensions": [
+      1280,
+      720
+    ],
+    "original_bytes": 2185813,
+    "web_bytes": 144636,
+    "web_sha256": "fa4dfabb7de0568bbdf3093776ab3546f88ebe751613710cf7aee9644050ee87"
+  },
+  {
+    "filename": "field-workbook-cover.webp",
+    "alt": "Portrait cover of the TRACTION Field Kit in charcoal, copper and ivory.",
+    "caption": "Collection D — Field Kit Cover",
+    "placement": "Workbook download card",
+    "original_dimensions": [
+      1103,
+      1426
+    ],
+    "sha256": "592978cb475187c101011ce69d57b14b59f1ec444c61b5f213f092bfbb14137f",
+    "source": "Collection D — Field Kit Cover",
+    "web": "assets/traction/field-workbook-cover.webp",
+    "repository_path": "assets/traction/field-workbook-cover.webp",
+    "web_dimensions": [
+      600,
+      776
+    ],
+    "original_bytes": 2839474,
+    "web_bytes": 131828,
+    "web_sha256": "d3acb29ad2392de1d97943ca0241ce7c32f1b64e7b1b9edcaa11039002390928"
+  },
+  {
+    "filename": "field-kit-mockup.webp",
+    "alt": "TRACTION Field Kit notebook and practical prospecting resources on an industrial workbench.",
+    "caption": "Collection D — Field Kit Mockup",
+    "placement": "Expanded Field Kit download panel",
+    "original_dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "de154f7b97d4332584a04e67611e5d5aa142844ca724f358be0023942ea6edfd",
+    "source": "Collection D — Field Kit Mockup",
+    "web": "assets/traction/field-kit-mockup.webp",
+    "repository_path": "assets/traction/field-kit-mockup.webp",
+    "web_dimensions": [
+      960,
+      540
+    ],
+    "original_bytes": 2666383,
+    "web_bytes": 128310,
+    "web_sha256": "191fe14566ef22dbd96d06e932c34e4bd0e495acc14804321452864a020250bc"
   }
 ]

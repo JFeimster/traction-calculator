@@ -165,6 +165,60 @@
       "kind": "utility",
       "path": null,
       "source": null
+    },
+    {
+      "id": "field-workbook",
+      "name": "Seven-Day Field Workbook",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/traction-seven-day-field-workbook.pdf",
+      "source": "resources/downloads/traction-seven-day-field-workbook.pdf",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "source-verification-log",
+      "name": "Source Verification Log",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/source-verification-log.csv",
+      "source": "resources/downloads/source-verification-log.csv",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "activity-followup-log",
+      "name": "Activity & Follow-Up Log",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/activity-followup-log.csv",
+      "source": "resources/downloads/activity-followup-log.csv",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "weekly-scorecard",
+      "name": "Weekly Scorecard",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/weekly-scorecard.csv",
+      "source": "resources/downloads/weekly-scorecard.csv",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "scorecard-guide",
+      "name": "Scorecard Guide",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/scorecard-guide.md",
+      "source": "resources/downloads/scorecard-guide.md",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "operating-workflow",
+      "name": "Operating Workflow",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/operating-workflow.md",
+      "source": "resources/downloads/operating-workflow.md",
+      "verification": "source_present_runtime_checks_outstanding"
     }
   ]
 }

@@ -16,7 +16,7 @@ The eight stages are Target your territory; Research real businesses; Assemble y
 
 ## Ecosystem status
 
-Available now: calculator, resource hub, six AI prompts, seven-day self-directed challenge, blank prospect registry and downloadable Field Kit. Proposed extensions include a structured Field Challenge program, TRACTION Live workshops, Academy curriculum, community activities, industry Field Guides, additional tools, Copilot and team training. These are development directions, not available products or enrollment offers. Validate participant needs and reuse existing delivery infrastructure before expanding.
+Available: calculator, resource hub, six AI prompts, seven-day checklist, blank prospect registry and participant Field Kit. The free [TRACTION: The Seven-Day Field Challenge](https://www.distilledfunding.com/challenge-page/traction-seven-day-field-challenge) is published in Wix; participant acceptance testing remains outstanding. This Phase 01 source release adds a printable workbook and editable templates. TRACTION Live workshops, Academy curriculum, future community activities, industry Field Guides, additional tools, Copilot and team training remain proposed extensions, not available products or enrollment offers. Validate participant needs and reuse existing delivery infrastructure before expanding.
 
 ## Use
 Open index.html directly in a modern browser, or serve the repository root with `python -m http.server 8000`. No install, API, database, login or build is required. Inputs stay in the browser. Copy a scenario summary or print/save as PDF. Clipboard access may require HTTPS; a manual copy fallback is provided.
@@ -71,11 +71,11 @@ Future improvements may include opt-in scenario comparison, reusable embeds and 
 
 ## Resource hub
 
-`/resources/` contains the Edition 19 framework, six prompts, seven-day challenge and blank prospect registry. The calculator remains at `/`. Downloads are static Markdown and CSV files. Checklist progress is session-only. Run `node --test tests/*.test.cjs`.
+`/resources/` contains the Edition 19 framework, six prompts, seven-day checklist, blank prospect registry, participant workbook PDF, verification and follow-up logs, weekly scorecard, scorecard guide and operating workflow. The calculator remains at `/`. Downloads are static Markdown, CSV, PDF and ZIP files. The Wix course CTA is an ordinary external link. Checklist progress is session-only. See the [Phase 01 release notes](docs/phase01-release.md). Run `node --test tests/*.test.cjs`.
 
 ## Edition 19 artwork and distribution
 
-The five approved WebP files are already stored in `assets/traction/` under their original optimized filenames. Preserve these files and their manifest; approved artwork loads natively. The Field Kit ZIP contains the four public operating resources; no internal editorial files are included.
+The five approved WebP files are already stored in `assets/traction/` under their original optimized filenames. Preserve these files and their manifest; approved artwork loads natively. The expanded Field Kit ZIP contains ten matching public participant resources; no internal editorial files, assessment answers or filled participant records are included. Three additional optimized course artwork derivatives are registered in the existing manifest.
 
 ## Marketing distribution
 

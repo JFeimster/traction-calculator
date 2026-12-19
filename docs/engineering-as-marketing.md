@@ -18,7 +18,7 @@ Default: static, ungated, no new dependencies, no tracking without approval. Reu
 
 ## TRACTION ecosystem application
 
-Apply this template to a new tool, learning resource or live training derivative without treating each as a separate product infrastructure. Start with a defined participant outcome, one practical exercise, one usable artifact and a validation step. Reuse the existing static resource hub, approved artwork, prompts and Field Kit. Educational delivery through existing community, program or event channels is a proposed extension; confirm capabilities before implementation.
+Apply this template to a new tool, learning resource or live training derivative without treating each as a separate product infrastructure. Start with a defined participant outcome, one practical exercise, one usable artifact and a validation step. Reuse the existing static resource hub, approved artwork, prompts and Field Kit. The published Field Challenge uses Wix Online Programs. Additional educational delivery through existing community, program or event channels remains proposed; confirm capabilities before implementation.
 
 For a live session, prepare one canonical facilitator resource and derive the recording, short clips, newsletter, blog article, group discussion, partner email, course lesson and prompt or worksheet as appropriate. Link derivatives to their source and distinguish drafts from published materials. Keep the existing Edition 19 campaign intact; create additional campaign entries only when destinations and scope are confirmed.
 
