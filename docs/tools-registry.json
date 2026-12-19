@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "description": "Public implementation inventory and proposed utility backlog; not a runtime configuration or availability guarantee.",
+  "baseUrl": "https://traction-calculator.vercel.app",
+  "statusDefinitions": {
+    "implemented": "Present in repository; runtime verification is separate.",
+    "proposed": "Concept only; not available for use."
+  },
+  "tools": [
+    {
+      "id": "traction-calculator",
+      "name": "TRACTION Calculator",
+      "status": "implemented",
+      "kind": "interactive",
+      "path": "/",
+      "source": "index.html",
+      "stage": "O",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "resource-hub",
+      "name": "TRACTION Resource Hub",
+      "status": "implemented",
+      "kind": "resource",
+      "path": "/resources/",
+      "source": "resources/index.html",
+      "verification": "source_present_runtime_checks_outstanding"
+    },
+    {
+      "id": "prompt-pack",
+      "name": "Six AI Prompts",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/traction-prompt-pack.md",
+      "source": "resources/downloads/traction-prompt-pack.md"
+    },
+    {
+      "id": "field-challenge-checklist",
+      "name": "Seven-Day Challenge",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/7-day-traction-challenge.md",
+      "source": "resources/downloads/7-day-traction-challenge.md"
+    },
+    {
+      "id": "prospect-registry",
+      "name": "Prospect Registry Template",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/prospect-registry-template.csv",
+      "source": "resources/downloads/prospect-registry-template.csv"
+    },
+    {
+      "id": "framework-download",
+      "name": "TRACTION Framework",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/traction-framework.md",
+      "source": "resources/downloads/traction-framework.md"
+    },
+    {
+      "id": "field-kit",
+      "name": "TRACTION Field Kit",
+      "status": "implemented",
+      "kind": "download",
+      "path": "/resources/downloads/traction-field-kit.zip",
+      "source": "resources/downloads/traction-field-kit.zip"
+    },
+    {
+      "id": "traction-score",
+      "name": "TRACTION Score",
+      "purpose": "Assess eight-stage operational maturity",
+      "priority": "priority",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "territory-planner",
+      "name": "Territory Planner",
+      "purpose": "Define market and industries",
+      "priority": "priority",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "activity-planner",
+      "name": "Activity Planner",
+      "purpose": "Model daily and weekly activity targets",
+      "priority": "priority",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "prospect-intelligence",
+      "name": "Prospect Intelligence Assistant",
+      "purpose": "Prepare source-based research briefs",
+      "priority": "priority",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "outreach-studio",
+      "name": "Outreach Studio",
+      "purpose": "Draft context-aware introductions",
+      "priority": "later",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "conversation-coach",
+      "name": "Conversation Coach",
+      "purpose": "Practice human conversations",
+      "priority": "later",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "follow-up-planner",
+      "name": "Follow-Up Planner",
+      "purpose": "Organize next actions",
+      "priority": "later",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "pipeline-analyzer",
+      "name": "Pipeline Analyzer",
+      "purpose": "Identify conversion bottlenecks",
+      "priority": "later",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "agency-playbook",
+      "name": "Agency Playbook Generator",
+      "purpose": "Document repeatable workflows",
+      "priority": "later",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    },
+    {
+      "id": "traction-copilot",
+      "name": "TRACTION Copilot",
+      "purpose": "Unify assisted implementation",
+      "priority": "later",
+      "status": "proposed",
+      "kind": "utility",
+      "path": null,
+      "source": null
+    }
+  ]
+}
