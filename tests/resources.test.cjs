@@ -15,7 +15,7 @@ const kitFiles = [
   'scorecard-guide.md', 'operating-workflow.md',
 ];
 const newFiles = kitFiles.slice(4);
-const newArt = ['field-challenge-cover.webp', 'field-workbook-cover.webp', 'field-kit-mockup.webp'];
+const newArt = ["field-challenge-cover.webp","field-workbook-cover.webp","field-kit-mockup.webp","resource-covers/01-eight-step-framework.webp","resource-covers/02-six-prompt-pack.webp","resource-covers/03-seven-day-checklist.webp","resource-covers/04-blank-prospect-registry.webp","resource-covers/05-source-verification-log.webp","resource-covers/06-activity-follow-up-log.webp","resource-covers/07-weekly-scorecard.webp","resource-covers/08-scorecard-guide.webp","resource-covers/09-operating-workflow.webp"];
 
 test('resource hub preserves controls, routes and all public downloads', () => {
   const h = read('resources/index.html');
@@ -55,7 +55,7 @@ test('published external course CTA, role-play and privacy safeguards', () => {
 test('all approved artwork assets are present and have alt text', () => {
   const h = read('resources/index.html');
   const images = [...h.matchAll(/<img\b[^>]*\bsrc="(\/assets\/traction\/[^"?#]+)"[^>]*>/g)];
-  assert.equal(images.length, 8);
+  assert.equal(images.length, 17);
   for (const [tag, url] of images) {
     const b = binary(url.slice(1));
     assert.equal(b.toString('ascii', 0, 4), 'RIFF', url);
@@ -142,4 +142,17 @@ test('registry contains the six added downloads without duplicate tool ids', () 
     assert.equal(item.kind, 'download'); assert.equal(item.source, downloads + name);
   }
   assert.ok(read('docs/ecosystem.md').includes(course));
+});
+
+test('resource library contains nine illustrated download cards', () => {
+  const h = read('resources/index.html');
+  const cards = [...h.matchAll(/<article class="resource-card">([\s\S]*?)<\/article>/g)];
+  assert.equal(cards.length, 9);
+  const expected = ["traction-framework.md","traction-prompt-pack.md","7-day-traction-challenge.md","prospect-registry-template.csv","source-verification-log.csv","activity-followup-log.csv","weekly-scorecard.csv","scorecard-guide.md","operating-workflow.md"];
+  cards.forEach(([, card], i) => {
+    assert.match(card, /loading="lazy"/);
+    assert.match(card, /width="800" height="600"/);
+    assert.ok(card.includes('href="/' + downloads + expected[i] + '" download'));
+    assert.ok(card.includes('class="resource-format"'));
+  });
 });

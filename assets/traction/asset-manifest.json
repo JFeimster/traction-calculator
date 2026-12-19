@@ -161,5 +161,140 @@
     "original_bytes": 2666383,
     "web_bytes": 128310,
     "web_sha256": "191fe14566ef22dbd96d06e932c34e4bd0e495acc14804321452864a020250bc"
+  },
+  {
+    "filename": "01-eight-step-framework.webp",
+    "alt": "Illustrative Eight-Step Framework resource cover",
+    "caption": "Eight-step framework",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/01-eight-step-framework.webp",
+    "repository_path": "assets/traction/resource-covers/01-eight-step-framework.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 74414,
+    "git_blob_sha": "858fb2ede683abd9c1d6f2dac5db5a382483e14d"
+  },
+  {
+    "filename": "02-six-prompt-pack.webp",
+    "alt": "Six-Prompt Pack cover with six numbered prompt cards",
+    "caption": "Six-prompt pack",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/02-six-prompt-pack.webp",
+    "repository_path": "assets/traction/resource-covers/02-six-prompt-pack.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 66574,
+    "git_blob_sha": "04f292b430d8ecf1456ff931adb63097cff7f864"
+  },
+  {
+    "filename": "03-seven-day-checklist.webp",
+    "alt": "Seven-Day Checklist cover with seven empty checkboxes",
+    "caption": "Seven-day checklist",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/03-seven-day-checklist.webp",
+    "repository_path": "assets/traction/resource-covers/03-seven-day-checklist.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 67458,
+    "git_blob_sha": "27e9be46d3a68065b77b06cd8cb7c1a2c374291a"
+  },
+  {
+    "filename": "04-blank-prospect-registry.webp",
+    "alt": "Blank Prospect Registry cover with an empty table",
+    "caption": "Blank prospect registry",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/04-blank-prospect-registry.webp",
+    "repository_path": "assets/traction/resource-covers/04-blank-prospect-registry.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 69780,
+    "git_blob_sha": "77e885d1945d40ebc535e180cc98397f01e788a7"
+  },
+  {
+    "filename": "05-source-verification-log.webp",
+    "alt": "Source Verification Log cover with a research worksheet",
+    "caption": "Source Verification Log",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/05-source-verification-log.webp",
+    "repository_path": "assets/traction/resource-covers/05-source-verification-log.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 82840,
+    "git_blob_sha": "852f8d83f3b2719567a19164f0107847eb99389f"
+  },
+  {
+    "filename": "06-activity-follow-up-log.webp",
+    "alt": "Activity and Follow-Up Log cover with a sample activity planner",
+    "caption": "Activity & Follow-Up Log",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/06-activity-follow-up-log.webp",
+    "repository_path": "assets/traction/resource-covers/06-activity-follow-up-log.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 86932,
+    "git_blob_sha": "601decd06a479bbfc2f9eef8987534c52eefffb8"
+  },
+  {
+    "filename": "07-weekly-scorecard.webp",
+    "alt": "Weekly Scorecard cover with an illustrative dashboard",
+    "caption": "Weekly Scorecard",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/07-weekly-scorecard.webp",
+    "repository_path": "assets/traction/resource-covers/07-weekly-scorecard.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 66366,
+    "git_blob_sha": "115870a91c5a62a63ebb1cb2c54d5ef5283fe047"
+  },
+  {
+    "filename": "08-scorecard-guide.webp",
+    "alt": "Scorecard Guide cover with a reference handbook",
+    "caption": "Scorecard Guide",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/08-scorecard-guide.webp",
+    "repository_path": "assets/traction/resource-covers/08-scorecard-guide.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 88920,
+    "git_blob_sha": "38ba132e0fe686feefc9aabf31e02b494b5af591"
+  },
+  {
+    "filename": "09-operating-workflow.webp",
+    "alt": "Operating Workflow cover with a conceptual process diagram",
+    "caption": "Operating Workflow",
+    "placement": "Resource Hub download card",
+    "source": "Collection H — Resource Hub Covers",
+    "web": "assets/traction/resource-covers/09-operating-workflow.webp",
+    "repository_path": "assets/traction/resource-covers/09-operating-workflow.webp",
+    "web_dimensions": [
+      800,
+      600
+    ],
+    "web_bytes": 64684,
+    "git_blob_sha": "27397226b3a0314ca562a92ef1eb0f520b90b7f9"
   }
 ]

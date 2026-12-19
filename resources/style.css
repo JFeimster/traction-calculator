@@ -111,3 +111,21 @@ section{padding:20px 0}
 @media(prefers-reduced-motion:reduce){.prompt-chevron{transition:none}}
 
 .academy-pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px 0}.academy-pager a{padding:12px}main textarea{min-height:120px}@media print{header,.subnav,.academy-pager,footer{display:none}body,main,section,article,textarea{background:#fff;color:#111}p{color:#222}textarea{border:1px solid #777}}
+
+/* Phase 01.4 — Collection H resource library */
+#downloads .phase01-workbook{display:flex;align-items:center;gap:20px;margin-bottom:20px;padding:18px;background:linear-gradient(120deg,#303631,var(--panel));}
+#downloads .phase01-workbook .phase01-img{width:96px;flex:none}
+#downloads .phase01-workbook a,.resource-download{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 14px;border:1px solid var(--accent);border-radius:6px;color:var(--accent);font-weight:600;text-decoration:none;font-size:14px}
+.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.resource-card{display:flex;flex-direction:column;padding:0;overflow:hidden;background:linear-gradient(155deg,#303631,var(--panel) 65%);border:1px solid var(--line);border-radius:12px;transition:transform .18s,border-color .18s,box-shadow .18s}
+.resource-cover{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:var(--bg);border-bottom:1px solid var(--line)}
+.resource-card-body{display:flex;flex:1;flex-direction:column;align-items:stretch;padding:16px;gap:8px}
+.resource-format{font-size:11px;letter-spacing:.12em;font-weight:700;color:var(--accent)}
+.resource-card h3{font-size:19px;line-height:1.3;margin:0}
+.resource-card p{font-size:14px;line-height:1.5;margin:0 0 8px}
+.resource-download{margin-top:auto;width:100%}
+.resource-download:hover,#downloads .phase01-workbook a:hover{background:var(--accent);color:var(--bg)}
+@media(hover:hover){.resource-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 24px #0004}}
+@media(max-width:900px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.resource-grid{grid-template-columns:1fr}#downloads .phase01-workbook{gap:12px;padding:14px}}
+@media(prefers-reduced-motion:reduce){.resource-card{transition:none}.resource-card:hover{transform:none}}
