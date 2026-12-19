@@ -88,3 +88,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 ## TRACTION Score
 
 [TRACTION Score](https://traction-calculator.vercel.app/tools/traction-score/) is a free, browser-only eight-stage self-assessment. See [methodology](docs/traction-score-methodology.md). Illustrative and unvalidated; not a readiness or funding score.
+
+## TRACTION Territory Planner
+
+[Territory Planner](https://traction-calculator.vercel.app/tools/territory-planner/) produces a focused market brief and controlled research batches using the original research prompt. See [methodology](docs/territory-planner.md).

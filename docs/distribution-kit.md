@@ -64,3 +64,7 @@ Except for the published Field Challenge program, these delivery extensions rema
 ## TRACTION Score (draft promotion)
 
 Eight stages. One score. One practical place to start. Free, ungated, unvalidated self-assessment: https://traction-calculator.vercel.app/tools/traction-score/
+
+## Territory Planner (draft promotion)
+
+Stop prospecting everywhere. Define a focused market and research plan: https://traction-calculator.vercel.app/tools/territory-planner/

@@ -84,10 +84,12 @@
       "name": "Territory Planner",
       "purpose": "Define market and industries",
       "priority": "priority",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/territory-planner/",
+      "source": "tools/territory-planner/index.html",
+      "dataBoundary": "browser_memory_only",
+      "verification": "source_present_runtime_checks_outstanding"
     },
     {
       "id": "activity-planner",

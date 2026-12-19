@@ -4,7 +4,7 @@ const stages=[
     "target-territory",
     "Target your territory",
     "Choose one manageable territory and industry.",
-    "/resources/#challenge",
+    "/tools/territory-planner/",
     [
       "No target market",
       "Choose markets ad hoc",
