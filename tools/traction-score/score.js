@@ -46,7 +46,7 @@ const stages=[
     "craft-conversations",
     "Craft relevant conversations",
     "Prepare three truthful introductions for human review.",
-    "/resources/#prompts",
+    "/tools/outreach-studio/",
     [
       "No defined drafting process",
       "Generic or improvised introductions",

@@ -129,11 +129,15 @@
       "id": "outreach-studio",
       "name": "Outreach Studio",
       "purpose": "Draft context-aware introductions",
-      "priority": "later",
-      "status": "proposed",
+      "priority": "priority",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/outreach-studio/",
+      "source": "tools/outreach-studio/index.html",
+      "dataBoundary": "browser_memory_only",
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/",
+      "frameworkAssociation": "C — Craft relevant conversations"
     },
     {
       "id": "conversation-coach",
@@ -273,7 +277,8 @@
         "territory-planner",
         "prospect-intelligence",
         "activity-planner",
-        "traction-calculator"
+        "traction-calculator",
+        "outreach-studio"
       ],
       "verification": "source_present_runtime_checks_outstanding"
     },

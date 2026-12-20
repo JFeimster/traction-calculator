@@ -103,7 +103,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 
 ## TRACTION Tools Hub
 
-[Explore all five tools](https://traction-calculator.vercel.app/tools/). The calculator remains at root. Each tool links to the shared directory and the next suggested workflow step.
+[Explore all six tools](https://traction-calculator.vercel.app/tools/). The calculator remains at root. Each tool links to the shared directory and the next suggested workflow step.
 
 ## Partner activation
 
@@ -112,3 +112,7 @@ The static [Academy](/resources/academy/) provides eight modules, onboarding, wo
 ### Academy and Resource Hub artwork
 
 Phase 03B.5C integrates five responsive Resource Hub artwork pairs and 18 optimized Academy images, including corrected diagrams with adjacent text equivalents. Module 06 and 07 covers remain text-only because their artwork needs further review; the campaign image is reserved for distribution. The onboarding page spells out the canonical stages. Artwork is displayed without cropping. The asset manifest records the imported files and checksums. Deployment and rendering status depend on the release checks, not this source record.
+
+## TRACTION Outreach Studio
+
+[Prepare human-reviewed introductions](https://traction-calculator.vercel.app/tools/outreach-studio/). Import the existing prospect registry, confirm permission and suppression, review facts and disclosures, and export a review record. No sending or live AI. See [methodology](docs/outreach-studio.md).

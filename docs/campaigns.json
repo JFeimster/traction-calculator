@@ -140,6 +140,16 @@
           "url": "https://traction-calculator.vercel.app/tools/?utm_source=wix_groups&utm_medium=community&utm_campaign=traction_partner_activation&utm_content=funnel_builders"
         }
       ]
+    },
+    {
+      "campaign": "traction_outreach",
+      "measurement": "not_instrumented",
+      "links": [
+        {
+          "label": "Outreach Studio",
+          "url": "https://traction-calculator.vercel.app/tools/outreach-studio/?utm_source=partner&utm_medium=embed&utm_campaign=traction_outreach&utm_content=outreach-studio"
+        }
+      ]
     }
   ]
 }

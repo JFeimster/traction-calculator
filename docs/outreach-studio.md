@@ -1,0 +1,5 @@
+# Outreach Studio
+
+Phase 04H — C: Craft relevant conversations. Local-only, single-record drafting and review. Import the exact 14-column TRACTION registry CSV (up to 500 rows / 1 MB), select a record, or enter a record manually. Original Prompt 3 text is retained; appended instructions adapt the channel. A user-confirmed permission is not independent legal verification. Suppressed, unresolved or incomplete records yield no draft or AI prompt. Imported suppressed records remain blocked even if edited, and matching name, domain or contact in the imported batch inherits suppression. This is not a global suppression database; maintain approved suppression records outside this tool and review them before contact. Exports are review records, not send lists or prospect registry rows. Email requires postal address and opt-out instructions. Local templates are starting drafts, not AI-generated text. Review all language and applicable rules independently. No network calls for prospect processing, storage, sending or funding determination.
+
+Run `node --test tests/*.test.cjs`. Browser/host acceptance remains separate.
