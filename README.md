@@ -136,3 +136,7 @@ New TRACTION utilities should include a compact, product-specific interactive he
 ### Agency Playbook Generator
 
 [Agency Playbook Generator](/tools/agency-playbook/) builds an editable, eight-stage operating playbook with roles, suggested capacity allocations, training and quality controls. A versioned JSON configuration enables user-controlled handoff and re-import; documents and CSVs are exported locally. Review and adapt all guidance to actual agency policies.
+
+### TRACTION Copilot
+
+[TRACTION Copilot](/tools/copilot/) is a deterministic guided entry point for the eight-stage workflow. It composes the six original prompts from the canonical prompt pack and supports explicit CSV and versioned JSON imports. Imported records stay in page memory until explicitly exported; it does not make external AI calls or send outreach.

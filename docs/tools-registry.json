@@ -295,7 +295,8 @@
         "conversation-coach",
         "follow-up-planner",
         "pipeline-analyzer",
-        "agency-playbook"
+        "agency-playbook",
+        "copilot"
       ],
       "verification": "source_present_runtime_checks_outstanding"
     },
@@ -323,6 +324,17 @@
       "kind": "download",
       "path": "/resources/partners/editorial-calendar.csv",
       "source": "resources/partners/editorial-calendar.csv"
+    },
+    {
+      "id": "copilot",
+      "name": "TRACTION Copilot",
+      "kind": "utility",
+      "status": "implemented",
+      "path": "/tools/copilot/",
+      "source": "tools/copilot/index.html",
+      "frameworkAssociation": "All eight TRACTION stages",
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/"
     }
   ]
 }
