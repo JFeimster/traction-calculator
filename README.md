@@ -116,3 +116,7 @@ Phase 03B.5C integrates five responsive Resource Hub artwork pairs and 18 optimi
 ## TRACTION Outreach Studio
 
 [Prepare human-reviewed introductions](https://traction-calculator.vercel.app/tools/outreach-studio/). Import the existing prospect registry, confirm permission and suppression, review facts and disclosures, and export a review record. No sending or live AI. See [methodology](docs/outreach-studio.md).
+
+### Conversation Coach
+
+[Conversation Coach](/tools/conversation-coach/) prepares and practices human conversations using browser-only, deterministic tools. It imports the 14-column prospect registry, carries suppression forward, provides synthetic practice and an illustrative self-review, and exports a registry handoff. Review permissions and all outputs; no outreach is sent and no live AI is used.

@@ -17,7 +17,7 @@
       "stage": "O",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "O — Observe the results"
+      "frameworkAssociation": "O \u2014 Observe the results"
     },
     {
       "id": "resource-hub",
@@ -95,7 +95,7 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "T — Target your territory"
+      "frameworkAssociation": "T \u2014 Target your territory"
     },
     {
       "id": "activity-planner",
@@ -109,7 +109,7 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "I — Implement disciplined follow-up · O — Observe the results"
+      "frameworkAssociation": "I \u2014 Implement disciplined follow-up \u00b7 O \u2014 Observe the results"
     },
     {
       "id": "prospect-intelligence",
@@ -123,7 +123,7 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "R — Research real businesses · A — Assemble your prospect pipeline"
+      "frameworkAssociation": "R \u2014 Research real businesses \u00b7 A \u2014 Assemble your prospect pipeline"
     },
     {
       "id": "outreach-studio",
@@ -137,17 +137,21 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "C — Craft relevant conversations"
+      "frameworkAssociation": "C \u2014 Craft relevant conversations"
     },
     {
       "id": "conversation-coach",
-      "name": "Conversation Coach",
-      "purpose": "Practice human conversations",
+      "name": "TRACTION Conversation Coach",
+      "purpose": "Prepare and practice truthful human conversations",
       "priority": "later",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/conversation-coach/",
+      "source": "tools/conversation-coach/index.html",
+      "stage": "T",
+      "frameworkAssociation": "T \u2014 Take the conversation offline",
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/"
     },
     {
       "id": "follow-up-planner",
@@ -278,7 +282,8 @@
         "prospect-intelligence",
         "activity-planner",
         "traction-calculator",
-        "outreach-studio"
+        "outreach-studio",
+        "conversation-coach"
       ],
       "verification": "source_present_runtime_checks_outstanding"
     },
