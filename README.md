@@ -128,3 +128,7 @@ New TRACTION utilities should include a compact, product-specific interactive he
 ### Follow-Up Planner
 
 [Follow-Up Planner](/tools/follow-up-planner/) supports local, permission-aware relationship planning. Import the 14-column registry, existing activity log, or planner handoff CSV; exports include the registry and a supplementary handoff retaining planning fields. Conversation Coach can export a compatible handoff. Nothing is automatically sent or scheduled; unknown permissions require review.
+
+### Pipeline Analyzer
+
+[Pipeline Analyzer](/tools/pipeline-analyzer/) compares user-entered or imported actual cohorts with explicit denominators, direct costs and illustrative scenarios. It imports existing weekly scorecards, registries, activity logs and planner handoffs as separate sources to avoid combining overlapping records. Unknown inputs remain unknown; cohort outcomes may be incomplete. All processing is local.

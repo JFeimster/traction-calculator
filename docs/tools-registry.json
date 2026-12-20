@@ -171,10 +171,13 @@
       "name": "Pipeline Analyzer",
       "purpose": "Identify conversion bottlenecks",
       "priority": "later",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/pipeline-analyzer/",
+      "source": "tools/pipeline-analyzer/index.html",
+      "frameworkAssociation": "O — Observe the results",
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/"
     },
     {
       "id": "agency-playbook",
@@ -287,7 +290,8 @@
         "traction-calculator",
         "outreach-studio",
         "conversation-coach",
-        "follow-up-planner"
+        "follow-up-planner",
+        "pipeline-analyzer"
       ],
       "verification": "source_present_runtime_checks_outstanding"
     },
