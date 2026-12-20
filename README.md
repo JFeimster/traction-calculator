@@ -124,3 +124,7 @@ Phase 03B.5C integrates five responsive Resource Hub artwork pairs and 18 optimi
 ### Interactive utility mastheads
 
 New TRACTION utilities should include a compact, product-specific interactive header demonstration as part of the same release. Reuse `tools/tool-hero.css` and `tools/tool-demo.css`; keep behavior in the utility directory, use fictional examples, support reduced motion and keyboard use, and keep demo state independent of the working application. Planned examples: Follow-Up Planner queue or timeline; Pipeline Analyzer conversion funnel; Agency Playbook Generator SOP preview; TRACTION Copilot guided workflow composer.
+
+### Follow-Up Planner
+
+[Follow-Up Planner](/tools/follow-up-planner/) supports local, permission-aware relationship planning. Import the 14-column registry, existing activity log, or planner handoff CSV; exports include the registry and a supplementary handoff retaining planning fields. Conversation Coach can export a compatible handoff. Nothing is automatically sent or scheduled; unknown permissions require review.

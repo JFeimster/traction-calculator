@@ -17,7 +17,7 @@
       "stage": "O",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "O \u2014 Observe the results"
+      "frameworkAssociation": "O — Observe the results"
     },
     {
       "id": "resource-hub",
@@ -95,7 +95,7 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "T \u2014 Target your territory"
+      "frameworkAssociation": "T — Target your territory"
     },
     {
       "id": "activity-planner",
@@ -109,7 +109,7 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "I \u2014 Implement disciplined follow-up \u00b7 O \u2014 Observe the results"
+      "frameworkAssociation": "I — Implement disciplined follow-up · O — Observe the results"
     },
     {
       "id": "prospect-intelligence",
@@ -123,7 +123,7 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "R \u2014 Research real businesses \u00b7 A \u2014 Assemble your prospect pipeline"
+      "frameworkAssociation": "R — Research real businesses · A — Assemble your prospect pipeline"
     },
     {
       "id": "outreach-studio",
@@ -137,7 +137,7 @@
       "dataBoundary": "browser_memory_only",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/",
-      "frameworkAssociation": "C \u2014 Craft relevant conversations"
+      "frameworkAssociation": "C — Craft relevant conversations"
     },
     {
       "id": "conversation-coach",
@@ -149,7 +149,7 @@
       "path": "/tools/conversation-coach/",
       "source": "tools/conversation-coach/index.html",
       "stage": "T",
-      "frameworkAssociation": "T \u2014 Take the conversation offline",
+      "frameworkAssociation": "T — Take the conversation offline",
       "verification": "source_present_runtime_checks_outstanding",
       "hubPath": "/tools/"
     },
@@ -158,10 +158,13 @@
       "name": "Follow-Up Planner",
       "purpose": "Organize next actions",
       "priority": "later",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/follow-up-planner/",
+      "source": "tools/follow-up-planner/index.html",
+      "frameworkAssociation": "I — Implement disciplined follow-up",
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/"
     },
     {
       "id": "pipeline-analyzer",
@@ -283,7 +286,8 @@
         "activity-planner",
         "traction-calculator",
         "outreach-studio",
-        "conversation-coach"
+        "conversation-coach",
+        "follow-up-planner"
       ],
       "verification": "source_present_runtime_checks_outstanding"
     },
