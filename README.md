@@ -132,3 +132,7 @@ New TRACTION utilities should include a compact, product-specific interactive he
 ### Pipeline Analyzer
 
 [Pipeline Analyzer](/tools/pipeline-analyzer/) compares user-entered or imported actual cohorts with explicit denominators, direct costs and illustrative scenarios. It imports existing weekly scorecards, registries, activity logs and planner handoffs as separate sources to avoid combining overlapping records. Unknown inputs remain unknown; cohort outcomes may be incomplete. All processing is local.
+
+### Agency Playbook Generator
+
+[Agency Playbook Generator](/tools/agency-playbook/) builds an editable, eight-stage operating playbook with roles, suggested capacity allocations, training and quality controls. A versioned JSON configuration enables user-controlled handoff and re-import; documents and CSVs are exported locally. Review and adapt all guidance to actual agency policies.

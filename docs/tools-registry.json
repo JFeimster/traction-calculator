@@ -184,10 +184,13 @@
       "name": "Agency Playbook Generator",
       "purpose": "Document repeatable workflows",
       "priority": "later",
-      "status": "proposed",
+      "status": "implemented",
       "kind": "utility",
-      "path": null,
-      "source": null
+      "path": "/tools/agency-playbook/",
+      "source": "tools/agency-playbook/index.html",
+      "frameworkAssociation": "N — Normalize and duplicate the process",
+      "verification": "source_present_runtime_checks_outstanding",
+      "hubPath": "/tools/"
     },
     {
       "id": "traction-copilot",
@@ -291,7 +294,8 @@
         "outreach-studio",
         "conversation-coach",
         "follow-up-planner",
-        "pipeline-analyzer"
+        "pipeline-analyzer",
+        "agency-playbook"
       ],
       "verification": "source_present_runtime_checks_outstanding"
     },
