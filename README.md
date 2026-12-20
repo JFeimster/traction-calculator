@@ -120,3 +120,7 @@ Phase 03B.5C integrates five responsive Resource Hub artwork pairs and 18 optimi
 ### Conversation Coach
 
 [Conversation Coach](/tools/conversation-coach/) prepares and practices human conversations using browser-only, deterministic tools. It imports the 14-column prospect registry, carries suppression forward, provides synthetic practice and an illustrative self-review, and exports a registry handoff. Review permissions and all outputs; no outreach is sent and no live AI is used.
+
+### Interactive utility mastheads
+
+New TRACTION utilities should include a compact, product-specific interactive header demonstration as part of the same release. Reuse `tools/tool-hero.css` and `tools/tool-demo.css`; keep behavior in the utility directory, use fictional examples, support reduced motion and keyboard use, and keep demo state independent of the working application. Planned examples: Follow-Up Planner queue or timeline; Pipeline Analyzer conversion funnel; Agency Playbook Generator SOP preview; TRACTION Copilot guided workflow composer.
