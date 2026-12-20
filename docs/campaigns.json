@@ -150,6 +150,47 @@
           "url": "https://traction-calculator.vercel.app/tools/outreach-studio/?utm_source=partner&utm_medium=embed&utm_campaign=traction_outreach&utm_content=outreach-studio"
         }
       ]
+    },
+    {
+      "campaign": "traction_ecosystem",
+      "description": "Partner-labeled utility links. Labels do not establish analytics or commissions.",
+      "links": [
+        {
+          "label": "Conversation Coach",
+          "source": "partner",
+          "medium": "embed",
+          "content": "conversation-coach",
+          "url": "https://traction-calculator.vercel.app/tools/conversation-coach/?utm_source=partner&utm_medium=embed&utm_campaign=traction_ecosystem&utm_content=conversation-coach"
+        },
+        {
+          "label": "Follow-Up Planner",
+          "source": "partner",
+          "medium": "embed",
+          "content": "follow-up-planner",
+          "url": "https://traction-calculator.vercel.app/tools/follow-up-planner/?utm_source=partner&utm_medium=embed&utm_campaign=traction_ecosystem&utm_content=follow-up-planner"
+        },
+        {
+          "label": "Pipeline Analyzer",
+          "source": "partner",
+          "medium": "embed",
+          "content": "pipeline-analyzer",
+          "url": "https://traction-calculator.vercel.app/tools/pipeline-analyzer/?utm_source=partner&utm_medium=embed&utm_campaign=traction_ecosystem&utm_content=pipeline-analyzer"
+        },
+        {
+          "label": "Agency Playbook Generator",
+          "source": "partner",
+          "medium": "embed",
+          "content": "agency-playbook",
+          "url": "https://traction-calculator.vercel.app/tools/agency-playbook/?utm_source=partner&utm_medium=embed&utm_campaign=traction_ecosystem&utm_content=agency-playbook"
+        },
+        {
+          "label": "TRACTION Copilot",
+          "source": "partner",
+          "medium": "embed",
+          "content": "copilot",
+          "url": "https://traction-calculator.vercel.app/tools/copilot/?utm_source=partner&utm_medium=embed&utm_campaign=traction_ecosystem&utm_content=copilot"
+        }
+      ]
     }
   ]
 }

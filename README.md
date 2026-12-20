@@ -140,3 +140,7 @@ New TRACTION utilities should include a compact, product-specific interactive he
 ### TRACTION Copilot
 
 [TRACTION Copilot](/tools/copilot/) is a deterministic guided entry point for the eight-stage workflow. It composes the six original prompts from the canonical prompt pack and supports explicit CSV and versioned JSON imports. Imported records stay in page memory until explicitly exported; it does not make external AI calls or send outreach.
+
+### Structured handoffs
+
+Conversation Coach can export a versioned conversation debrief JSON containing user-reported outcomes and next actions. Follow-Up Planner and Copilot can import it; Pipeline Analyzer displays debriefs as unconfirmed candidate matches. Follow-Up Planner can also export a versioned planner JSON preserving channel permission details. These files may contain sensitive business information and are transferred only when the user explicitly exports and imports them. The canonical 14-column prospect registry remains supported.

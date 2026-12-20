@@ -134,3 +134,7 @@ Relevance beats volume. Prepare source-backed introductions for human review: ht
 ```
 
 No automated outreach. Campaign labels only. Test iframe on the intended host.
+
+## Complete toolkit sharing
+
+The [Tools Hub](/tools/) provides direct links and copyable iframe examples for all eleven utilities, including Copilot. Partner UTM labels identify the intended campaign context; they do not establish measured traffic, conversions, commissions or attribution. Clipboard, print and iframe behavior depend on the embedding host.
